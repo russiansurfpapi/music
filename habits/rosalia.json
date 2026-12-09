@@ -5,9 +5,74 @@
     {
       "title": "rosalia_interviews_raw.md",
       "url": ""
+    },
+    {
+      "title": "NPR (via WUSF), 2022",
+      "url": "https://www.wusf.org/2022-04-24/rosalia-is-unafraid-to-pull-from-every-corner-of-the-world"
+    },
+    {
+      "title": "Ara, 2026",
+      "url": "https://en.ara.cat/food/10-restaurants-in-barcelona-that-rosalia-likes_1_5708034.html"
+    },
+    {
+      "title": "Japan National Tourism Organization",
+      "url": "https://www.japan.travel/es/es/blog/rosalia-y-su-amor-por-japon-el-escenario-de-la-fiebre-motomami/"
+    },
+    {
+      "title": "El Independiente, 2023",
+      "url": "https://www.elindependiente.com/?p=3082794"
+    },
+    {
+      "title": "Hola, 2023",
+      "url": "https://www.hola.com/us/celebrities/20230103539717/rosalia-and-rauw-alejandro-welcomed-2023-in-japan"
     }
   ],
   "habits": [
+    {
+      "category": "travel",
+      "habit": "Tokyo is the one city Rosalía keeps going back to whenever she can, whether for a romantic trip, work or sightseeing, because it feels safe, respectful and sensitive.",
+      "quote": "Es increíble, es un sitio que te da la sensación de seguridad, de que puedes estar ahí tan tranquilo. De mucha unidad. De mucho respeto. De sensibilidad",
+      "try_it": "Find one city that calms you and go back to it instead of always chasing new places.",
+      "source": "El Independiente, 2023",
+      "url": "https://www.elindependiente.com/?p=3082794",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "travel",
+      "habit": "She and Rauw Alejandro spent the 2022-23 New Year holidays in Japan with a group of friends, singing karaoke and enjoying Japanese food and drinks.",
+      "quote": "The famous couple took to social media to share how they were spending their holidays in Japan alongside a group of friends.",
+      "try_it": "Ring in the New Year somewhere new with friends and a karaoke night.",
+      "source": "Hola, 2023",
+      "url": "https://www.hola.com/us/celebrities/20230103539717/rosalia-and-rauw-alejandro-welcomed-2023-in-japan",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "travel",
+      "habit": "Japan has repeatedly fed her music and image, from a Shibuya karaoke reference to the song 'Sakura' and 'Chicken Teriyaki' on Motomami.",
+      "quote": "Un karaoke en Shibuya, el término sakura y la salsa teriyaki, son algunas de las referencias japonesas que la artista ha tomado para crear auténticos hits.",
+      "try_it": "Bring back one idea from each trip and actually use it in your work or hobby.",
+      "source": "Japan National Tourism Organization",
+      "url": "https://www.japan.travel/es/es/blog/rosalia-y-su-amor-por-japon-el-escenario-de-la-fiebre-motomami/",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "travel",
+      "habit": "Long stays in Miami, Los Angeles, New York, Puerto Rico and the Dominican Republic shaped the sound of Motomami and even how she writes in Spanglish.",
+      "quote": "If I didn't travel and if I didn't spend so much time in Miami, in Los Angeles, New York and then Puerto Rico, Républica Dominicana — all of that really affected the way this album sounds",
+      "try_it": "Stay somewhere long enough to shop and run errands like a local.",
+      "source": "NPR (via WUSF), 2022",
+      "url": "https://www.wusf.org/2022-04-24/rosalia-is-unafraid-to-pull-from-every-corner-of-the-world",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "travel",
+      "habit": "She says she loves the United States and that spending time there changes the way she makes music.",
+      "quote": "[The U.S.] is such a different place and I love it. I think it changes the way I make music.",
+      "try_it": "",
+      "source": "NPR (via WUSF), 2022",
+      "url": "https://www.wusf.org/2022-04-24/rosalia-is-unafraid-to-pull-from-every-corner-of-the-world",
+      "added": "2026-12-09"
+    },
     {
       "category": "fun",
       "habit": "Rosalía can listen to boleros for hours.",
@@ -15,6 +80,24 @@
       "try_it": "Put on a bolero playlist for a long, slow evening.",
       "source": "Billboard — Rosalía Talks New Album Motomami, Being In Love and Cooking (2022)",
       "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fun",
+      "habit": "In Tokyo her go-to shop is the Don Quijote discount store, where she went in the early hours after finishing the 'Tuya' video shoot and bought a Hello Kitty towel.",
+      "quote": "Se llama Don Quijote, tienen un montón de plantas y un montón de cosas. Me compré una toalla con la Hello Kitty y cosas así",
+      "try_it": "On trips, hit a big local everyday store, not just tourist shops.",
+      "source": "El Independiente, 2023",
+      "url": "https://www.elindependiente.com/?p=3082794",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fun",
+      "habit": "When back in Barcelona she eats at classic spots such as the Gothic Quarter tapas bar La Palma and Rafa Zafra's seafood restaurant Estimar, where she posed with the whole team.",
+      "quote": "Rosalía knows it well; it is one of the most charismatic Catalan cuisine establishments in the Gothic Quarter.",
+      "try_it": "Keep a short list of hometown restaurants you return to every visit.",
+      "source": "Ara, 2026",
+      "url": "https://en.ara.cat/food/10-restaurants-in-barcelona-that-rosalia-likes_1_5708034.html",
       "added": "2026-12-09"
     },
     {

@@ -5,9 +5,101 @@
     {
       "title": "don_toliver_interviews_raw.md",
       "url": ""
+    },
+    {
+      "title": "V Magazine, 2022",
+      "url": "https://vmagazine.com/article/don-toliver-hits-the-gas-on-new-music/"
+    },
+    {
+      "title": "W Magazine, 2021",
+      "url": "https://wmagazine.com/culture/don-toliver-new-album-life-of-a-don-interview"
+    },
+    {
+      "title": "Briefly summary of Los Angeles Times, 2026",
+      "url": "https://briefly-stg.herokuapp.com/anchor/Music/story/how-mount-wilson-and-calabasas-roads-fueled-don-tolivers-new-album-octane"
+    },
+    {
+      "title": "Boardroom, 2026",
+      "url": "https://boardroom.tv/don-toliver-cover-story/"
+    },
+    {
+      "title": "GQ (via Yahoo), 2024",
+      "url": "https://ca.news.yahoo.com/don-toliver-bringing-harleys-hip-173048918.html"
     }
   ],
   "habits": [
+    {
+      "category": "routine",
+      "habit": "Before concerts he drinks lots of ginger tea with lemon and honey, and usually goes to sleep after a show rather than partying.",
+      "quote": "Ginger tea, lemon and honey.",
+      "try_it": "Ginger, lemon and honey tea before a big day of talking.",
+      "source": "V Magazine, 2022",
+      "url": "https://vmagazine.com/article/don-toliver-hits-the-gas-on-new-music/",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "travel",
+      "habit": "For Life of a Don he rented a waterfront house in Miami's Venetian Islands, flew in his favorite producers, and spent every other day on a boat or jet skis with friends.",
+      "quote": "Since his spot was on the water, Toliver and his friends would spend every other day on a boat or riding jet skis.",
+      "try_it": "Rent a place on the water with friends and alternate work days with boat days.",
+      "source": "W Magazine, 2021",
+      "url": "https://wmagazine.com/culture/don-toliver-new-album-life-of-a-don-interview",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "travel",
+      "habit": "He says he rarely goes to Miami, but when he did he caught a big vibe and locked in at the studio there.",
+      "quote": "I made a lot of this project in Miami. I just really caught a big vibe out there.",
+      "try_it": "Use a change of scenery to focus on one project.",
+      "source": "V Magazine, 2022",
+      "url": "https://vmagazine.com/article/don-toliver-hits-the-gas-on-new-music/",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "travel",
+      "habit": "He traveled to Medellín, Colombia, where Kali Uchis's family lives, to shoot videos and spent time with her relatives.",
+      "quote": "the pair traveled to Colombia, where Kali Uchis’s family lives",
+      "try_it": "Visit your partner's family hometown and let them show you around.",
+      "source": "W Magazine, 2021",
+      "url": "https://wmagazine.com/culture/don-toliver-new-album-life-of-a-don-interview",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "travel",
+      "habit": "Going home to Houston means seeing his mom, his family and his close friends.",
+      "quote": "Yeah, I went to go see my mom for sure. My family’s there and my close friends.",
+      "try_it": "Build a home visit into every busy stretch.",
+      "source": "V Magazine, 2022",
+      "url": "https://vmagazine.com/article/don-toliver-hits-the-gas-on-new-music/",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "travel",
+      "habit": "He bounces between Houston and Los Angeles constantly, and in Houston loves off-roading his Porsche 911 Dakar down the long dirt road behind his house.",
+      "quote": "I love to go off-roading. Having a 911 that can go off-road, like when I got to go through my backyard. It’s like a long dirt road in Houston.",
+      "try_it": "Find a back road near home for an unhurried drive.",
+      "source": "Boardroom, 2026",
+      "url": "https://boardroom.tv/don-toliver-cover-story/",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "travel",
+      "habit": "Mount Wilson Observatory in the San Gabriel Mountains, with its domes and telescopes, inspired his album Octane.",
+      "quote": "Don Toliver drew inspiration for Octane from the Mount Wilson Observatory, finding the site's domes and telescopes creatively energizing.",
+      "try_it": "Drive up to a nearby observatory or lookout for a reset.",
+      "source": "Briefly summary of Los Angeles Times, 2026",
+      "url": "https://briefly-stg.herokuapp.com/anchor/Music/story/how-mount-wilson-and-calabasas-roads-fueled-don-tolivers-new-album-octane",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "travel",
+      "habit": "The Hardstone Psycho 'chapters' are based on real spots near his home where he goes to chill, which he keeps private.",
+      "quote": "I definitely didn't want to give real locations because they’re spots that I sometimes go and chill around the area I live in.",
+      "try_it": "Keep a few secret local spots just for yourself.",
+      "source": "GQ (via Yahoo), 2024",
+      "url": "https://ca.news.yahoo.com/don-toliver-bringing-harleys-hip-173048918.html",
+      "added": "2026-12-09"
+    },
     {
       "category": "fun",
       "habit": "Don Toliver is a self-described motorhead who loves car and motor culture and built an album around it.",
@@ -24,6 +116,15 @@
       "try_it": "Dig into an era you love and borrow its vibe for a night out.",
       "source": "AllHipHop, Michael Jackson inspired Love Sick",
       "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fun",
+      "habit": "In Houston he rides his Harley through downtown and cruises Westheimer, saying the city has a feeling like nowhere else no matter what you ride.",
+      "quote": "Well, in Houston, it’s a different feeling than anywhere else in the world no matter what you riding.",
+      "try_it": "Take a slow cruise through your own city's main streets.",
+      "source": "GQ (via Yahoo), 2024",
+      "url": "https://ca.news.yahoo.com/don-toliver-bringing-harleys-hip-173048918.html",
       "added": "2026-12-09"
     },
     {

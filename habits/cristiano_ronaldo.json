@@ -5,6 +5,34 @@
     {
       "title": "ronaldo_fitness.md",
       "url": ""
+    },
+    {
+      "title": "Khaleej Times, 2019",
+      "url": "https://www.khaleejtimes.com/sport/local/unstoppable-ronaldo-wins-globe-soccer-award-in-dubai"
+    },
+    {
+      "title": "Greek Reporter, 2025",
+      "url": "https://greekreporter.com/2025/07/12/cristiano-ronaldo-vacation-greece-luxury-yacht/"
+    },
+    {
+      "title": "¡HOLA!, 2024",
+      "url": "https://www.hola.com/actualidad/20240102245979/georgina-y-ronaldo-nochevieja-en-madeira/"
+    },
+    {
+      "title": "Goal, 2025",
+      "url": "https://www.goal.com/en-au/lists/cristiano-ronaldo-quiet-holiday-yacht-mallocra-georgina-rodriguez-al-nassr-return/blt59a74d2d2340777c"
+    },
+    {
+      "title": "Euro Weekly News, 2020",
+      "url": "https://euroweeklynews.com/2020/08/20/ronaldo-says-goodbye-to-spain-after-spending-weeks-cruising-the-mediterranean-on-his-super-yacht/"
+    },
+    {
+      "title": "¡HOLA!, 2020",
+      "url": "https://www.hola.com/actualidad/20200502167085/cristiano-ronaldo-madeira-hijo/"
+    },
+    {
+      "title": "DNotícias, 2020",
+      "url": "https://www.dnoticias.pt/2020/3/9/65654-ronaldo-ja-relaxa-com-a-familia-em-casa-no-funchal/"
     }
   ],
   "habits": [
@@ -72,12 +100,75 @@
       "added": "2026-12-09"
     },
     {
+      "category": "travel",
+      "habit": "Spends summer holidays cruising the Mediterranean on his own yacht with Georgina and the children, stopping in Mallorca, Menorca, Ibiza, Monaco and Saint-Tropez for watersports and snorkelling.",
+      "quote": "Ronaldo has spent his summer travelling the seas of Mallorca, Menorca, el literal del a Sierra de Tramuntana and Ibiza, practising watersports and snorkelling with his family.",
+      "try_it": "Rent a boat for a day and snorkel along a stretch of coast.",
+      "source": "Euro Weekly News, 2020",
+      "url": "https://euroweeklynews.com/2020/08/20/ronaldo-says-goodbye-to-spain-after-spending-weeks-cruising-the-mediterranean-on-his-super-yacht/",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "travel",
+      "habit": "In summer 2025 he again started his break with the family on a yacht off Mallorca.",
+      "quote": "Ronaldo was spotted relaxing on a private yacht with Georgina Rodriguez off the coast of Mallorca .",
+      "try_it": "",
+      "source": "Goal, 2025",
+      "url": "https://www.goal.com/en-au/lists/cristiano-ronaldo-quiet-holiday-yacht-mallocra-georgina-rodriguez-al-nassr-return/blt59a74d2d2340777c",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "travel",
+      "habit": "After Mallorca he takes his yacht, the CG MARE, to the Greek islands, including Evia, Skiathos and Skopelos, and had earlier holidayed in Messenia.",
+      "quote": "After spending part of his summer vacation in Mallorca , Cristiano Ronaldo has chosen Greece as his next destination.",
+      "try_it": "Split a summer trip between two island groups instead of one resort.",
+      "source": "Greek Reporter, 2025",
+      "url": "https://greekreporter.com/2025/07/12/cristiano-ronaldo-vacation-greece-luxury-yacht/",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "travel",
+      "habit": "Goes back to his home island of Madeira with Georgina and the kids, relaxing by the pool at his house overlooking the port of Funchal.",
+      "quote": "tendo já aproveitado o clima ameno para banhos de piscina e brincadeiras com os filhos",
+      "try_it": "",
+      "source": "DNotícias, 2020",
+      "url": "https://www.dnoticias.pt/2020/3/9/65654-ronaldo-ja-relaxa-com-a-familia-em-casa-no-funchal/",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "travel",
+      "habit": "Goes to Dubai almost every late December for the Globe Soccer Awards and says he loves coming there.",
+      "quote": "It's such a wonderful place. I love coming to Dubai.",
+      "try_it": "",
+      "source": "Khaleej Times, 2019",
+      "url": "https://www.khaleejtimes.com/sport/local/unstoppable-ronaldo-wins-globe-soccer-award-in-dubai",
+      "added": "2026-12-09"
+    },
+    {
       "category": "fun",
       "habit": "Ronaldo swims recreationally at home, often with his son.",
       "quote": "Swims recreationally at home, often with his son",
       "try_it": "Turn a family pool trip into your easy recovery day.",
       "source": "ronaldo_fitness.md",
       "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fun",
+      "habit": "Hikes Madeira's mountain trails with his eldest son and posts it as discovering his island.",
+      "quote": "Discovering my island with the best company",
+      "try_it": "Take your kid or a friend on a hike in the place you grew up.",
+      "source": "¡HOLA!, 2020",
+      "url": "https://www.hola.com/actualidad/20200502167085/cristiano-ronaldo-madeira-hijo/",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "hosting",
+      "habit": "Rang in 2024 on Madeira with his whole family (his mother, sisters and brother) at a fireworks dinner.",
+      "quote": "Cristiano Ronaldo y Georgina Rodríguez han querido despedir el año en la tierra del futbolista portugués, en la isla de Madeira.",
+      "try_it": "Bring the whole extended family together in your hometown for New Year.",
+      "source": "¡HOLA!, 2024",
+      "url": "https://www.hola.com/actualidad/20240102245979/georgina-y-ronaldo-nochevieja-en-madeira/",
       "added": "2026-12-09"
     },
     {
