@@ -1,0 +1,462 @@
+{
+  "person": "Harry Kane",
+  "kind": "athlete",
+  "sources": [
+    {
+      "title": "harry_kane_fitness.md",
+      "url": ""
+    }
+  ],
+  "habits": [
+    {
+      "category": "routine",
+      "habit": "Kane arrives at training around 8:30am even though he doesn't have to report until 9am.",
+      "quote": "arrives at training around 8:30am when he doesn't have to report until 9am",
+      "try_it": "Arrive 30 minutes early to your most important commitment.",
+      "source": "harry_kane_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "routine",
+      "habit": "Kane goes to the gym before team training.",
+      "quote": "is in the gym before training",
+      "try_it": "Fit a short gym session before your workday starts.",
+      "source": "harry_kane_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "routine",
+      "habit": "Kane trains the exact same way every single day.",
+      "quote": "training the exact same way every single day",
+      "try_it": "Keep your training routine identical day to day.",
+      "source": "harry_kane_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "routine",
+      "habit": "Kane tracks his sleep quality, heart rate patterns and recovery with an Oura Ring 5.",
+      "quote": "monitors sleep quality, heart rate patterns, and recovery responses",
+      "try_it": "Use a sleep tracker to notice what helps you rest.",
+      "source": "harry_kane_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fun",
+      "habit": "Kane plays competitive training games on his OxeFit system with his family.",
+      "quote": "Competitive training games (uses the gamification features with family)",
+      "try_it": "Turn a workout into a family competition.",
+      "source": "harry_kane_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fun",
+      "habit": "Kane treats time at home with his wife and children as his mental reset.",
+      "quote": "Time at home with wife and children described as his \"mental reset",
+      "try_it": "Protect family time as your recovery.",
+      "source": "harry_kane_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fun",
+      "habit": "Kane occasionally goes out with his wife or friends without counting calories.",
+      "quote": "Goes out with wife or friends occasionally without calorie counting",
+      "try_it": "Let a night out with friends be a night off from tracking.",
+      "source": "harry_kane_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "quirks",
+      "habit": "Kane is the first one to lead out onto the pitch at training.",
+      "quote": "is the first one to lead out onto the pitch",
+      "try_it": "",
+      "source": "harry_kane_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "Kane has a personal chef and nutritionist, Dan Sargeant, who has prepared his meals 6 days a week for about 8-9 years.",
+      "quote": "Sargeant prepares meals for Kane",
+      "try_it": "Batch-cook healthy meals for most days of the week.",
+      "source": "harry_kane_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "Kane's breakfast is often brown bread with avocado and a 2-3 egg omelette with spinach.",
+      "quote": "Brown bread with avocado + 2-3 egg omelette with spinach",
+      "try_it": "",
+      "source": "harry_kane_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "Some mornings Kane eats coconut yogurt with berries, homemade granola and honey, or oatmeal.",
+      "quote": "coconut yogurt with berries, homemade granola, and honey",
+      "try_it": "Make your own granola for breakfast.",
+      "source": "harry_kane_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "Kane adjusts his calories and carbs to the intensity of the day's planned training session.",
+      "quote": "So, I adjust my calorie and carb intake accordingly.",
+      "try_it": "Eat more carbs on active days and fewer on quiet ones.",
+      "source": "harry_kane_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "On lighter training days Kane cuts carbs from one meal and eats just protein and vegetables.",
+      "quote": "Cuts carbs from one meal, goes protein + vegetables only",
+      "try_it": "",
+      "source": "harry_kane_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "Kane starts carb-loading Friday morning before Saturday matches.",
+      "quote": "Begins carb-loading Friday morning before Saturday matches",
+      "try_it": "Eat more carbs the day before a race or big event.",
+      "source": "harry_kane_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "Kane's favorite lunch is salmon, rice and vegetables.",
+      "quote": "I love salmon, rice and veg",
+      "try_it": "",
+      "source": "harry_kane_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "Kane has salad and vegetables with every meal.",
+      "quote": "Salad and vegetables with every meal",
+      "try_it": "Add a side salad to every meal.",
+      "source": "harry_kane_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "Kane's dinner is white fish, salmon, chicken or sometimes beef, always with vegetables and salad.",
+      "quote": "Fish (white fish or salmon), chicken, or sometimes beef",
+      "try_it": "",
+      "source": "harry_kane_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "Kane snacks on natural yogurt, fresh fruit, and seeds and nuts.",
+      "quote": "Seeds and nuts",
+      "try_it": "Keep nuts and fruit around for snacks.",
+      "source": "harry_kane_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "After matches Kane eats whatever he feels like, such as sushi or pizza.",
+      "quote": "sushi, pizza — whatever I feel like",
+      "try_it": "Reward a big effort with a meal you really want.",
+      "source": "harry_kane_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "Kane drinks substantial water throughout the day.",
+      "quote": "Prioritizes drinking substantial water throughout the day",
+      "try_it": "",
+      "source": "harry_kane_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "Kane avoids alcohol, following Ronaldo's model.",
+      "quote": "Alcohol (follows Ronaldo's model)",
+      "try_it": "",
+      "source": "harry_kane_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "Kane avoids fast food, sugary drinks, fried and processed foods, excessive sweets and high-fat meats.",
+      "quote": "Sugary beverages",
+      "try_it": "",
+      "source": "harry_kane_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "Kane takes fish oils, multivitamins, BCAAs, whey protein and calcium.",
+      "quote": "BCAA (branched-chain amino acids)",
+      "try_it": "",
+      "source": "harry_kane_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "Kane has occasional cheat meals with his family for psychological relief.",
+      "quote": "Occasional cheat meals with family provide psychological relief",
+      "try_it": "Plan a relaxed treat meal with family.",
+      "source": "harry_kane_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "Kane does a bodyweight circuit of mountain climber push-ups, vertical jumps, plank push-ups, leaning tower lunges and plank shoulder taps, 4 sets of 10 each.",
+      "quote": "Mountain climber push-ups",
+      "try_it": "Do this five-move circuit at home, 4 x 10.",
+      "source": "harry_kane_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "Kane does not chase heavy max lifts; he trains for explosiveness, stability and injury prevention.",
+      "quote": "He does NOT chase heavy max lifts",
+      "try_it": "",
+      "source": "harry_kane_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "Kane does plyometrics: box jumps, hurdle hops and broad jumps.",
+      "quote": "box jumps, hurdle hops, broad jumps",
+      "try_it": "",
+      "source": "harry_kane_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "Kane does single-leg exercises focused on hamstrings and glutes to correct imbalances.",
+      "quote": "hamstring and glute focus for acceleration and pace",
+      "try_it": "Add single-leg deadlifts or lunges.",
+      "source": "harry_kane_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "Kane boxes for upper-body power, coordination and stress relief.",
+      "quote": "added for upper-body power, coordination, and stress relief",
+      "try_it": "Try a boxing class to blow off stress.",
+      "source": "harry_kane_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "Kane does digital Pilates and strength training with form feedback on an OxeFit XS1.",
+      "quote": "Digital Pilates",
+      "try_it": "",
+      "source": "harry_kane_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "Kane's ball-control drill is dribbling between cones with alternating-foot toe-taps and a Cruyff turn at the far cone.",
+      "quote": "Dribble between cones with alternating-foot toe-taps, Cruyff turn at far cone",
+      "try_it": "",
+      "source": "harry_kane_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "Kane does ladder drills: in-and-out, side-to-side, forward-backward, jump-and-stick, crossover step and quick feet.",
+      "quote": "in-and-out, side-to-side, forward-backward, jump-and-stick, crossover step, quick feet",
+      "try_it": "Use an agility ladder for a quick footwork warm-up.",
+      "source": "harry_kane_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "Kane uses reaction ball training for his reflexes.",
+      "quote": "Reaction ball training",
+      "try_it": "",
+      "source": "harry_kane_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "Kane builds cardio with interval running rather than long slow distance.",
+      "quote": "High-intensity sprints alternating with moderate-paced jogging",
+      "try_it": "Alternate sprints and jogs instead of a steady run.",
+      "source": "harry_kane_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "Kane does shuttle runs and explosive hill sprints.",
+      "quote": "Shuttle runs and explosive hill sprints",
+      "try_it": "Find a hill and do short sprints.",
+      "source": "harry_kane_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "Kane uses Oura readiness and recovery scores to decide when to push hard and when to rest.",
+      "quote": "Uses readiness and recovery scores to determine when to push hard vs. prioritize rest",
+      "try_it": "Go easy on days your body shows poor recovery.",
+      "source": "harry_kane_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "Kane uses cryotherapy to reduce inflammation and soreness.",
+      "quote": "exposing his body to very cold temperatures for brief periods",
+      "try_it": "",
+      "source": "harry_kane_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "Kane takes ice baths as standard post-training recovery.",
+      "quote": "standard post-training recovery",
+      "try_it": "Try a cold bath after a hard session.",
+      "source": "harry_kane_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "Kane gets massage and physical therapy for recovery.",
+      "quote": "improves blood flow to muscles, reduces soreness",
+      "try_it": "",
+      "source": "harry_kane_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "Kane foam rolls for mobility.",
+      "quote": "self-myofascial release for mobility",
+      "try_it": "",
+      "source": "harry_kane_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "Kane uses vagus nerve stimulation to promote rest and recovery.",
+      "quote": "activating the parasympathetic nervous system to promote rest and recovery",
+      "try_it": "",
+      "source": "harry_kane_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "Kane does core stability work in every session.",
+      "quote": "Core stability work in every session",
+      "try_it": "End every workout with a few minutes of core.",
+      "source": "harry_kane_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "work",
+      "habit": "Kane does extended free kick practice sessions that build stamina through repetition and concentration.",
+      "quote": "Extended sessions that build stamina through repetition and concentration",
+      "try_it": "Repeat one key skill in long focused sessions.",
+      "source": "harry_kane_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "mindset",
+      "habit": "Kane loves training and treats working hard as his dream.",
+      "quote": "Personally, I love training",
+      "try_it": "",
+      "source": "harry_kane_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "mindset",
+      "habit": "Kane aims to finish his career with no regrets.",
+      "quote": "I don't want to come to the end of my career and have any regrets, I want to be the best I can be.",
+      "try_it": "Ask what you'd regret not trying.",
+      "source": "harry_kane_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "mindset",
+      "habit": "Kane takes inspiration from Ronaldo's longevity to keep playing as long as possible.",
+      "quote": "just inspires me to play for as long as possible",
+      "try_it": "Pick an older role model who is still thriving.",
+      "source": "harry_kane_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "mindset",
+      "habit": "Kane focuses on the little details.",
+      "quote": "In football, it's the little details that can help you become the best you can be.",
+      "try_it": "",
+      "source": "harry_kane_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "mindset",
+      "habit": "Kane believes preparation happens off the pitch as much as on it.",
+      "quote": "Preparation is not just what happens on the pitch, but what happens off it too.",
+      "try_it": "",
+      "source": "harry_kane_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "mindset",
+      "habit": "Kane believes every percentage of gain matters.",
+      "quote": "Every single percentage matters.",
+      "try_it": "",
+      "source": "harry_kane_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "mindset",
+      "habit": "Kane makes a point of switching off sometimes to keep balance.",
+      "quote": "I think it's important to switch off sometimes.",
+      "try_it": "Schedule real downtime.",
+      "source": "harry_kane_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    }
+  ]
+}

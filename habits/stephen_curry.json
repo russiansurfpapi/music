@@ -1,0 +1,534 @@
+{
+  "person": "Stephen Curry",
+  "kind": "athlete",
+  "sources": [
+    {
+      "title": "steph_curry_fitness.md",
+      "url": ""
+    }
+  ],
+  "habits": [
+    {
+      "category": "routine",
+      "habit": "On off days Curry wakes at 8:00 AM.",
+      "quote": "8:00 AM | Wake up",
+      "try_it": "",
+      "source": "steph_curry_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "routine",
+      "habit": "Curry sleeps from 11:00 PM to 8:00 AM, nine hours in bed to get eight hours of sleep.",
+      "quote": "11:00 PM to 8:00 AM (9 hours in bed, targeting 8 hours of sleep)",
+      "try_it": "Budget an extra hour in bed beyond the sleep you need.",
+      "source": "steph_curry_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "routine",
+      "habit": "Curry uses no screens after 10:30 PM, on advice from sleep specialist Cheri Mah.",
+      "quote": "Adopted on advice from sleep specialist Cheri Mah",
+      "try_it": "Set a screens-off time 30 minutes before bed.",
+      "source": "steph_curry_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "routine",
+      "habit": "Curry chooses sleep over nightlife, believing consistent sleep gives him a competitive edge.",
+      "quote": "Curry prioritizes sleep over nightlife",
+      "try_it": "",
+      "source": "steph_curry_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "routine",
+      "habit": "On off days Curry takes an afternoon nap around 5:00 PM.",
+      "quote": "Afternoon nap (~5:00 PM on off days)",
+      "try_it": "",
+      "source": "steph_curry_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "routine",
+      "habit": "Curry naps on game days before heading to the arena.",
+      "quote": "Sleeps before heading to arena",
+      "try_it": "Nap before a big evening event.",
+      "source": "steph_curry_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "routine",
+      "habit": "On off days Curry trains basketball at 9:30 AM, does neurocognitive training at noon and recovery work at 3:00 PM.",
+      "quote": "3:00 PM | Recovery work (foam rolling, soft tissue, float tank)",
+      "try_it": "Give your day fixed blocks for work, skill and recovery.",
+      "source": "steph_curry_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "routine",
+      "habit": "Curry's 20-minute pre-game ritual starts 90 minutes before tipoff.",
+      "quote": "begins 90 minutes before tipoff",
+      "try_it": "Start your pre-event ritual at a set time.",
+      "source": "steph_curry_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "routine",
+      "habit": "Curry listens to a pre-game playlist to set his mental tone.",
+      "quote": "Listens to music to set mental tone",
+      "try_it": "Build a playlist that gets you into focus mode.",
+      "source": "steph_curry_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fun",
+      "habit": "Curry plays with his kids at 8:15 AM right after waking on off days.",
+      "quote": "8:15 AM | Play with kids",
+      "try_it": "Spend the first minutes of the day with your family.",
+      "source": "steph_curry_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fun",
+      "habit": "Curry has family time at 8:00 PM.",
+      "quote": "8:00 PM | Family time",
+      "try_it": "",
+      "source": "steph_curry_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fun",
+      "habit": "Curry winds down with movies and relaxation at 9:30 PM.",
+      "quote": "9:30 PM | Movies/relaxation",
+      "try_it": "",
+      "source": "steph_curry_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "hosting",
+      "habit": "Curry has a family dinner around 6:30-7:00 PM, with favorites like Ayesha's chicken parmigiana and Spanish-rub chicken with parsley-mint sauce.",
+      "quote": "favorites include Ayesha's chicken parmigiana and Spanish-rub chicken with parsley-mint sauce",
+      "try_it": "Make a regular family dinner time with a few signature dishes.",
+      "source": "steph_curry_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "quirks",
+      "habit": "Since 2013 Curry takes a shot from the tunnel on his way back to the locker room, with staff member Curtis passing him the ball.",
+      "quote": "Since 2013, shoots from the tunnel while heading back to the locker room.",
+      "try_it": "",
+      "source": "steph_curry_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "quirks",
+      "habit": "Curry sprints a 100-meter dash from the tunnel to the locker room before games.",
+      "quote": "Sprints from tunnel to locker room.",
+      "try_it": "Do a quick sprint to wake your body before performing.",
+      "source": "steph_curry_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "quirks",
+      "habit": "Curry posts a \"Lock In\" tweet as his final mental switch into game mode.",
+      "quote": "Posts to social media as final mental switch into game mode.",
+      "try_it": "Use a small signal to mark switching into focus.",
+      "source": "steph_curry_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "quirks",
+      "habit": "Curry eats a PB&J sandwich close to tipoff.",
+      "quote": "PB&J sandwich close to tipoff.",
+      "try_it": "",
+      "source": "steph_curry_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "quirks",
+      "habit": "Curry built his pre-game routine by keeping whatever felt right and discarding the rest.",
+      "quote": "Whatever felt right, he kept in the routine, other things, he discarded",
+      "try_it": "Let rituals evolve; drop parts that don't help.",
+      "source": "steph_curry_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "Curry eats the same game-day breakfast: eggs with breakfast meats and spinach, yogurt with granola and berries, and a protein smoothie.",
+      "quote": "I eat pretty much the same breakfast every time.",
+      "try_it": "Have a fixed breakfast for important days.",
+      "source": "steph_curry_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "Curry sometimes adds half a waffle to breakfast for extra carbs.",
+      "quote": "Sometimes half a waffle for extra carbs",
+      "try_it": "",
+      "source": "steph_curry_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "On off days Curry's breakfast is a smoothie with antioxidants and protein.",
+      "quote": "Breakfast (smoothie with antioxidants and protein)",
+      "try_it": "",
+      "source": "steph_curry_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "Curry's pre-game meal is fish or chicken with pasta or rice and vegetables.",
+      "quote": "Protein (fish or chicken) + pasta or rice + vegetables",
+      "try_it": "",
+      "source": "steph_curry_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "Ayesha's pasta sauce with San Marzano tomatoes, garlic, basil, bay leaves and eggplant is a staple of Curry's diet.",
+      "quote": "Ayesha's pasta sauce with San Marzano tomatoes, garlic, basil, bay leaves, and eggplant is a staple.",
+      "try_it": "Cook one homemade pasta sauce as a house staple.",
+      "source": "steph_curry_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "Curry eats gluten-free as part of eating healthier.",
+      "quote": "Curry has publicly referenced eating gluten-free",
+      "try_it": "",
+      "source": "steph_curry_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "Curry emphasizes whole foods such as strawberries, raspberries, apples, kale, broccoli, zucchini, bell pepper and spinach.",
+      "quote": "Fresh fruits (strawberries, raspberries, apples)",
+      "try_it": "",
+      "source": "steph_curry_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "Curry has about 10 meal containers prepared around 10 AM with vegetables, protein and sweet potatoes.",
+      "quote": "~10 meal containers prepared around 10 AM with vegetables, protein, and sweet potatoes",
+      "try_it": "Meal-prep containers in the morning for the day.",
+      "source": "steph_curry_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "Curry snacks on nuts and fruits throughout the day.",
+      "quote": "Nuts and fruits throughout the day",
+      "try_it": "",
+      "source": "steph_curry_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "Curry eats meals cooked by Ayesha built around quinoa, grilled chicken and pasta with fresh vegetables.",
+      "quote": "meals emphasize quinoa, grilled chicken, pasta with fresh vegetables",
+      "try_it": "",
+      "source": "steph_curry_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "Curry takes whey protein, creatine and omega-3s.",
+      "quote": "Creatine (stamina and energy)",
+      "try_it": "",
+      "source": "steph_curry_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "In the offseason Curry trains chest on Monday with push-ups, Nautilus presses, pec deck, bench press and dumbbell flys and presses.",
+      "quote": "Monday — Chest:",
+      "try_it": "",
+      "source": "steph_curry_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "In the offseason Curry trains back on Tuesday with pull-ups, seated rows, lat pulldowns and T-bar rows.",
+      "quote": "Tuesday — Back:",
+      "try_it": "",
+      "source": "steph_curry_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "In the offseason Curry trains shoulders on Wednesday with Arnold presses, raises, overhead presses and shrugs.",
+      "quote": "Wednesday — Shoulders:",
+      "try_it": "",
+      "source": "steph_curry_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "In the offseason Curry trains biceps and triceps on Thursday.",
+      "quote": "Thursday — Biceps & Triceps:",
+      "try_it": "",
+      "source": "steph_curry_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "Curry does 45 minutes on the treadmill on his Friday cardio day.",
+      "quote": "Treadmill: 45 minutes",
+      "try_it": "",
+      "source": "steph_curry_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "Curry built his training around the trap bar deadlift, progressing from 200 lbs to 400 lbs.",
+      "quote": "progressed from 200 lbs to 400 lbs",
+      "try_it": "Learn the trap bar deadlift to strengthen hips.",
+      "source": "steph_curry_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "Curry does single-leg strength work: single-leg deadlifts, reverse lunges and rear-foot-elevated Bulgarian split squats.",
+      "quote": "Single-leg strength exercises became the foundation",
+      "try_it": "Add Bulgarian split squats to leg day.",
+      "source": "steph_curry_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "Curry does the single-leg hip airplane yoga pose for balance and hip strength.",
+      "quote": "Yoga-derived balance and hip strength",
+      "try_it": "",
+      "source": "steph_curry_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "Curry does alternating dead bugs and bird dogs for core stability.",
+      "quote": "Core stability and anti-rotation",
+      "try_it": "Do dead bugs and bird dogs as a core routine.",
+      "source": "steph_curry_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "In season Curry does his strength work before practice rather than as a standalone session.",
+      "quote": "done before practice rather than as a standalone session",
+      "try_it": "",
+      "source": "steph_curry_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "Curry takes 300-500 shots per 60-90 minute shooting session, which doubles as conditioning.",
+      "quote": "300-500 shots per session means constant movement",
+      "try_it": "Make skill practice continuous enough to count as cardio.",
+      "source": "steph_curry_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "Before games Curry does 15-20 minutes of game-speed ball-handling drills.",
+      "quote": "Figure 8s, behind-the-back crosses, one-hand behind-the-back movements",
+      "try_it": "",
+      "source": "steph_curry_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "Curry's pre-game shooting warm-up is 100+ shots, starting near the basket and moving outward.",
+      "quote": "starts with form shooting near the basket, gradually moves outward",
+      "try_it": "Warm up close and easy, then progress outward.",
+      "source": "steph_curry_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "Curry floats for about an hour in a sensory deprivation tank at Reboot Float Spa in San Francisco, aiming for once every two weeks.",
+      "quote": "Uses Reboot Float Spa in San Francisco",
+      "try_it": "Try a float tank session.",
+      "source": "steph_curry_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "Curry foam rolls before every training session.",
+      "quote": "Foam rolling before every training session (non-negotiable)",
+      "try_it": "Foam roll before every workout.",
+      "source": "steph_curry_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "Curry stretches before and after workouts.",
+      "quote": "Stretching and flexibility work (pre- and post-workout)",
+      "try_it": "",
+      "source": "steph_curry_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "Curry does yoga for flexibility and mindfulness.",
+      "quote": "Yoga for flexibility and mindfulness",
+      "try_it": "",
+      "source": "steph_curry_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "Curry takes Epsom salt baths.",
+      "quote": "Epsom salt baths",
+      "try_it": "Take an Epsom salt bath after a hard day.",
+      "source": "steph_curry_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "Curry gets soft tissue restoration therapy.",
+      "quote": "Soft tissue restoration therapy",
+      "try_it": "",
+      "source": "steph_curry_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "Curry does balance work on an Airex pad with vision obstruction and strobe goggles.",
+      "quote": "Balance work on Airex pad with vision obstruction and strobe goggles",
+      "try_it": "Practice balancing on one leg with eyes closed.",
+      "source": "steph_curry_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "Curry wears Zamst ankle braces in every game.",
+      "quote": "Zamst ankle braces worn in every game",
+      "try_it": "",
+      "source": "steph_curry_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "Curry keeps his weight around 190 lbs, avoiding bulk that would stress his ankles.",
+      "quote": "avoided adding bulk that would stress ankles",
+      "try_it": "",
+      "source": "steph_curry_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "work",
+      "habit": "Curry trains with the FITLIGHT system, reading flashing wall lights while executing dribble moves.",
+      "quote": "Colored lights mounted on walls that flash during drills.",
+      "try_it": "",
+      "source": "steph_curry_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "work",
+      "habit": "Curry drills in strobe goggles that intermittently block his vision.",
+      "quote": "The goggles intermittently block vision",
+      "try_it": "",
+      "source": "steph_curry_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "work",
+      "habit": "In Curry's seven-spot shooting drill a shot only counts if he makes it and correctly reads the lights.",
+      "quote": "a shot only counts as a \"make\" if Curry makes the basket AND correctly reads the lights",
+      "try_it": "Add a mental task to practice so the real thing feels easy.",
+      "source": "steph_curry_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "work",
+      "habit": "Curry's training simulates game-like speed, pressure and decision-making in every drill.",
+      "quote": "simulate game-like situations in training",
+      "try_it": "Practice under conditions close to the real event.",
+      "source": "steph_curry_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "work",
+      "habit": "Curry wears custom Under Armour sneakers designed for his feet.",
+      "quote": "Custom Under Armour sneakers scientifically designed for his feet",
+      "try_it": "",
+      "source": "steph_curry_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "mindset",
+      "habit": "Curry uses visualization and mental rehearsal of successful shots and plays.",
+      "quote": "Visualization and mental rehearsal of successful shots and plays",
+      "try_it": "Rehearse success in your head before you perform.",
+      "source": "steph_curry_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "mindset",
+      "habit": "Curry overloads his senses in training so games feel slower and simpler.",
+      "quote": "Overload the sensory system and nervous system",
+      "try_it": "Practice harder than the real thing.",
+      "source": "steph_curry_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    }
+  ]
+}
