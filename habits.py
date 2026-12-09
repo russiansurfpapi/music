@@ -13,6 +13,9 @@ full-text index on each run, so it works offline.
 Usage:
     python3 habits.py research "Rosalía" --kind artist        # web + YouTube -> habits
     python3 habits.py from-file kelly_slater_fitness.md --person "Kelly Slater" --kind athlete
+    python3 habits.py from-url https://... https://youtu.be/... --person "Kali Uchis" --kind artist
+    python3 habits.py add --person "Kelly Slater" --category travel "Goes back to Tavarua every year"
+    python3 habits.py fetch https://... page.txt --title "GQ, 2024"   # save a page for import
     python3 habits.py search dinner party                     # full-text, ranked
     python3 habits.py search --category hosting
     python3 habits.py search morning --kind athlete
@@ -84,6 +87,13 @@ def slugify(name: str) -> str:
 
 def person_path(person: str) -> Path:
     return HABITS_DIR / f"{slugify(person)}.json"
+
+
+def _rel(p: Path) -> str:
+    try:
+        return str(p.relative_to(HERE))
+    except ValueError:
+        return str(p)
 
 
 def load_person(person: str) -> dict:
@@ -406,7 +416,43 @@ def research_person(person: str, kind: str = "artist", extra_docs=None,
     habits = extract_habits(person, docs)
     sources = [{"title": d["title"], "url": d.get("url", "")} for d in docs]
     added, dupes = save_habits(person, kind, habits, sources)
-    print(f"  {added} habits saved to {person_path(person).relative_to(HERE)}"
+    print(f"  {added} habits saved to {_rel(person_path(person))}"
+          + (f" ({dupes} already known)" if dupes else ""))
+    return added
+
+
+def fetch_doc(url: str, title: str = "", use_bright_data: bool = False,
+              use_deepgram: bool = False) -> dict:
+    """One link -> {"title", "url", "text"}. YouTube links give a transcript."""
+    import discover_influences as di
+    m = re.search(r"(?:v=|youtu\.be/|shorts/)([A-Za-z0-9_-]{11})", url)
+    if m:
+        text = di.extract_youtube_transcript(m.group(1), use_deepgram=use_deepgram)
+    else:
+        text = di.fetch_article_text(url, use_bright_data=use_bright_data)
+    return {"title": title or _page_title(url), "url": url, "text": text or ""}
+
+
+def _page_title(url: str) -> str:
+    host = re.sub(r"^www\.", "", re.sub(r"^https?://", "", url).split("/")[0])
+    return host or url
+
+
+def from_urls(person: str, kind: str, urls: list, title: str = "",
+              use_bright_data: bool = False, use_deepgram: bool = False) -> int:
+    docs = []
+    for u in urls:
+        d = fetch_doc(u, title if len(urls) == 1 else "", use_bright_data, use_deepgram)
+        print(f"  {u[:70]:<72} {len(d['text']) if d['text'] else 'FAILED'}")
+        if d["text"]:
+            docs.append(d)
+    if not docs:
+        print("Nothing readable. Try --bright-data, or save the page text and use from-file.")
+        return 0
+    found = extract_habits(person, docs)
+    added, dupes = save_habits(person, kind, found,
+                               [{"title": d["title"], "url": d["url"]} for d in docs])
+    print(f"{added} habits saved to {_rel(person_path(person))}"
           + (f" ({dupes} already known)" if dupes else ""))
     return added
 
@@ -523,6 +569,30 @@ def main():
     f.add_argument("--person", required=True)
     f.add_argument("--kind", choices=KINDS, default="other")
 
+    u = sub.add_parser("from-url", help="Extract habits from article or YouTube links")
+    u.add_argument("urls", nargs="+")
+    u.add_argument("--person", required=True)
+    u.add_argument("--kind", choices=KINDS, default="artist")
+    u.add_argument("--title", default="", help="Source name, e.g. 'GQ, 2024' (one link only)")
+    u.add_argument("--bright-data", action="store_true")
+    u.add_argument("--deepgram", action="store_true")
+
+    ad = sub.add_parser("add", help="Save one habit by hand")
+    ad.add_argument("habit")
+    ad.add_argument("--person", required=True)
+    ad.add_argument("--category", choices=list(CATEGORIES), required=True)
+    ad.add_argument("--kind", choices=KINDS, default="")
+    ad.add_argument("--quote", default="")
+    ad.add_argument("--source", default="")
+    ad.add_argument("--url", default="")
+    ad.add_argument("--try-it", default="")
+
+    fe = sub.add_parser("fetch", help="Save a page or YouTube transcript as text for import")
+    fe.add_argument("url")
+    fe.add_argument("out")
+    fe.add_argument("--title", default="")
+    fe.add_argument("--bright-data", action="store_true")
+
     s = sub.add_parser("search", help="Full-text search (prefix match on every word)")
     s.add_argument("words", nargs="*")
     s.add_argument("--category", choices=list(CATEGORIES))
@@ -560,9 +630,26 @@ def main():
         p = Path(a.path)
         habits = extract_habits(a.person, [{"title": p.name, "url": "", "text": p.read_text()}])
         added, dupes = save_habits(a.person, a.kind, habits, [{"title": p.name, "url": ""}])
-        print(f"{added} habits saved to {person_path(a.person).relative_to(HERE)}"
+        print(f"{added} habits saved to {_rel(person_path(a.person))}"
               + (f" ({dupes} already known)" if dupes else ""))
         export_markdown()
+    elif a.cmd == "from-url":
+        from_urls(a.person, a.kind, a.urls, a.title, a.bright_data, a.deepgram)
+        export_markdown()
+    elif a.cmd == "add":
+        h = {"category": a.category, "habit": a.habit.strip(), "quote": a.quote.strip(),
+             "try_it": a.try_it.strip(), "source": a.source.strip(), "url": a.url.strip()}
+        src = [{"title": h["source"], "url": h["url"]}] if (h["source"] or h["url"]) else []
+        added, _ = save_habits(a.person, a.kind or load_person(a.person).get("kind", "other"),
+                               [h], src)
+        print("Saved." if added else "Already in the library.")
+        export_markdown()
+    elif a.cmd == "fetch":
+        d = fetch_doc(a.url, a.title, a.bright_data)
+        if not d["text"]:
+            sys.exit(f"FAILED {a.url} (try --bright-data)")
+        Path(a.out).write_text(f"URL: {d['url']}\nTITLE: {d['title']}\n{d['text']}")
+        print(f"{len(d['text'])} chars -> {a.out}")
     elif a.cmd == "import":
         docs = [read_source_file(f) for f in a.source_file]
         content = "\n\n".join(d["text"] for d in docs)

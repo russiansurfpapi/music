@@ -94,3 +94,21 @@ def test_mongo_failure_never_blocks_save(monkeypatch, tmp_path):
     monkeypatch.setattr(habits, "habits_collection", boom)
     assert habits.save_habits("X", "other", [{"category": "fun", "habit": "Juggles"}], []) == (1, 0)
     assert habits._mongo_disabled
+
+
+def test_from_urls_and_add(monkeypatch, tmp_path):
+    _use_tmp(monkeypatch, tmp_path)
+    page = "He flies to Tokyo every spring. “Tokyo resets me,” he says."
+    monkeypatch.setattr(habits, "fetch_doc", lambda u, t="", *a: {
+        "title": t or "example.com", "url": u, "text": page if "ok" in u else ""})
+    monkeypatch.setattr(habits, "_call_claude", lambda prompt, **k: json.dumps([
+        {"category": "travel", "habit": "Flies to Tokyo every spring",
+         "quote": '"Tokyo resets me,"', "source": "example.com", "try_it": ""},
+        {"category": "travel", "habit": "Loves Lisbon", "quote": "Lisbon is home",
+         "source": "example.com", "try_it": ""}]))
+    assert habits.from_urls("Test Person", "artist", ["https://ok.example.com/a", "https://bad"]) == 2
+    rows = habits.search(person="Test Person")
+    assert {r["habit"]: r["quote"] for r in rows} == {
+        "Flies to Tokyo every spring": "Tokyo resets me,", "Loves Lisbon": ""}
+    assert all(r["url"] == "https://ok.example.com/a" for r in rows)
+    assert habits.from_urls("Test Person", "artist", ["https://bad"]) == 0
