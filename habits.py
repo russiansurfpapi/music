@@ -3,9 +3,12 @@
 Collects routines, travel spots, pastimes, hosting style and quirks for the
 artists and athletes we research, and keeps them searchable for inspiration.
 
-Storage: one JSON file per person in habits/ (committed, readable on GitHub).
-Search loads every file into an in-memory SQLite full-text index on each run,
-so there is no index file that can go stale.
+Storage: one JSON file per person in habits/ (committed, readable on GitHub),
+mirrored to MongoDB (collection `habits`, the same cluster and database as
+mongo_catalog.py) on every save — one document per habit. The JSON is the
+origin; `sync-mongo` rebuilds the collection from it. A Mongo failure never
+blocks a save. Local search loads the JSON into an in-memory SQLite
+full-text index on each run, so it works offline.
 
 Usage:
     python3 habits.py research "Rosalía" --kind artist        # web + YouTube -> habits
@@ -17,6 +20,7 @@ Usage:
     python3 habits.py show "Kelly Slater"
     python3 habits.py people
     python3 habits.py export                                  # rewrite HABITS.md
+    python3 habits.py sync-mongo                              # push every habit to MongoDB
     python3 habits.py import raw.json --person "Messi" --kind athlete --source-file messi_fitness.md
         # habits extracted elsewhere (e.g. by Claude in a session): same quote check, same merge
 
@@ -62,6 +66,8 @@ CATEGORIES = {
     "work": "How they work and create: process, tools, environment",
     "mindset": "Rules they live by, how they handle pressure, criticism, setbacks",
 }
+
+MIRROR_TO_MONGO = os.getenv("HABITS_MONGO", "1") != "0"
 
 KINDS = ("artist", "athlete", "founder", "writer", "other")
 
@@ -121,7 +127,74 @@ def save_habits(person: str, kind: str, habits: list, sources: list) -> tuple:
     record["habits"].sort(key=lambda h: (list(CATEGORIES).index(h["category"])
                                          if h["category"] in CATEGORIES else 99))
     person_path(person).write_text(json.dumps(record, indent=2, ensure_ascii=False) + "\n")
+    if MIRROR_TO_MONGO:
+        mirror_person(record)
     return added, len(habits) - added
+
+
+# ---------------------------------------------------------------------------
+# MongoDB mirror
+# ---------------------------------------------------------------------------
+
+_mongo_disabled = False
+
+
+def _mongo_docs(record: dict) -> list:
+    import hashlib
+    slug = slugify(record["person"])
+    return [{
+        "_id": f"{slug}:{hashlib.md5(_habit_key(h).encode()).hexdigest()[:12]}",
+        "person": record["person"],
+        "person_slug": slug,
+        "kind": record.get("kind", "other"),
+        **{k: h.get(k, "") for k in ("category", "habit", "quote", "try_it",
+                                     "source", "url", "added")},
+    } for h in record["habits"]]
+
+
+def habits_collection():
+    import mongo_catalog
+    col = mongo_catalog.get_db()["habits"]
+    col.create_index("person_slug")
+    col.create_index([("category", 1), ("kind", 1)])
+    col.create_index([("habit", "text"), ("quote", "text"), ("try_it", "text"),
+                      ("person", "text")], name="habits_text",
+                     default_language="none")
+    return col
+
+
+def mirror_person(record: dict, col=None) -> bool:
+    """Replace this person's documents in Mongo. Never raises."""
+    global _mongo_disabled
+    if _mongo_disabled:
+        return False
+    try:
+        col = col if col is not None else habits_collection()
+        col.delete_many({"person_slug": slugify(record["person"])})
+        docs = _mongo_docs(record)
+        if docs:
+            col.insert_many(docs)
+        return True
+    except Exception as e:  # missing MONGODB_URI, network, auth...
+        _mongo_disabled = True
+        print(f"  MongoDB mirror skipped ({e}); run `habits.py sync-mongo` later",
+              file=sys.stderr)
+        return False
+
+
+def sync_mongo(col=None) -> int:
+    """Rebuild the collection from habits/*.json. Returns documents written."""
+    col = col if col is not None else habits_collection()
+    records = load_all()
+    col.delete_many({"person_slug": {"$nin": [slugify(r["person"]) for r in records]}})
+    n = 0
+    for rec in records:
+        col.delete_many({"person_slug": slugify(rec["person"])})
+        docs = _mongo_docs(rec)
+        if docs:
+            col.insert_many(docs)
+        n += len(docs)
+    return n
 
 
 # ---------------------------------------------------------------------------
@@ -252,6 +325,20 @@ def extract_habits(person: str, docs: list, char_budget: int = 60000) -> list:
     content = "\n\n".join(parts)[:char_budget]
     raw = parse_json_array(_call_claude(build_prompt(person, content)))
     return clean_habits(raw, content, docs)
+
+
+def read_source_file(path) -> dict:
+    """A local source. Saved web pages may start with "URL: ..." and
+    "TITLE: ..." lines; those become the habit's link and source name."""
+    p = Path(path)
+    text = p.read_text()
+    doc = {"title": p.name, "url": "", "text": text}
+    lines = text.split("\n", 2)
+    if lines[0].startswith("URL: "):
+        doc["url"] = lines[0][5:].strip()
+        if len(lines) > 1 and lines[1].startswith("TITLE: "):
+            doc["title"] = lines[1][7:].strip() or p.name
+    return doc
 
 
 # ---------------------------------------------------------------------------
@@ -460,6 +547,7 @@ def main():
 
     sub.add_parser("people", help="Who is in the library")
     sub.add_parser("export", help="Rewrite HABITS.md")
+    sub.add_parser("sync-mongo", help="Rebuild the MongoDB habits collection from habits/")
     sub.add_parser("categories", help="List categories")
 
     a = ap.parse_args()
@@ -476,18 +564,19 @@ def main():
               + (f" ({dupes} already known)" if dupes else ""))
         export_markdown()
     elif a.cmd == "import":
-        docs = [{"title": Path(f).name, "url": "", "text": Path(f).read_text()}
-                for f in a.source_file]
+        docs = [read_source_file(f) for f in a.source_file]
         content = "\n\n".join(d["text"] for d in docs)
         raw = json.loads(Path(a.json_path).read_text())
         habits = clean_habits(raw, content, docs)
         for h in habits:  # sub-source names inside a file are kept; link the file
             h["source"] = h["source"] or docs[0]["title"]
+            if not h["url"] and len(docs) == 1:
+                h["url"] = docs[0]["url"]
         dropped_quotes = sum(1 for r, h in zip(
             [r for r in raw if isinstance(r, dict) and r.get("category") in CATEGORIES
              and r.get("habit")], habits) if r.get("quote") and not h["quote"])
         added, dupes = save_habits(a.person, a.kind, habits,
-                                   [{"title": d["title"], "url": ""} for d in docs])
+                                   [{"title": d["title"], "url": d["url"]} for d in docs])
         print(f"{a.person}: {added} added, {dupes} duplicate, "
               f"{len(raw) - len(habits)} rejected, {dropped_quotes} quotes not in source removed")
         export_markdown()
@@ -508,6 +597,8 @@ def main():
                 counts[h["category"]] = counts.get(h["category"], 0) + 1
             summary = ", ".join(f"{k} {v}" for k, v in counts.items())
             print(f"{rec['person']:<24} {rec.get('kind', ''):<8} {len(rec['habits']):>3}  {summary}")
+    elif a.cmd == "sync-mongo":
+        print(f"{sync_mongo()} habits written to MongoDB collection 'habits'")
     elif a.cmd == "export":
         print(f"Wrote {export_markdown().relative_to(HERE)}")
     elif a.cmd == "categories":

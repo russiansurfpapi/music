@@ -9,6 +9,8 @@ import habits  # noqa: E402
 
 
 def _use_tmp(monkeypatch, tmp_path):
+    # Never touch a real cluster from tests; the Mongo tests opt back in.
+    monkeypatch.setattr(habits, "MIRROR_TO_MONGO", False)
     monkeypatch.setattr(habits, "HABITS_DIR", tmp_path / "habits")
     monkeypatch.setattr(habits, "EXPORT_PATH", tmp_path / "HABITS.md")
 
@@ -63,3 +65,32 @@ def test_search_prefix_accents_and_filters(monkeypatch, tmp_path):
     assert habits.search(["rosalia"])  # accent-insensitive
     md = habits.export_markdown().read_text()
     assert "## Hosting (1)" in md and "**Messi:** Naps after training" in md
+
+
+def test_mongo_mirror_replaces_person_and_sync_drops_removed(monkeypatch, tmp_path):
+    mongomock = __import__("pytest").importorskip("mongomock")
+    _use_tmp(monkeypatch, tmp_path)
+    monkeypatch.setattr(habits, "MIRROR_TO_MONGO", True)
+    col = mongomock.MongoClient().db.habits
+    monkeypatch.setattr(habits, "habits_collection", lambda: col)
+    monkeypatch.setattr(habits, "_mongo_disabled", False)
+    h = lambda t: {"category": "travel", "habit": t, "quote": "", "try_it": ""}
+    habits.save_habits("Kelly Slater", "athlete", [h("Returns to Tavarua, Fiji")], [])
+    habits.save_habits("Kelly Slater", "athlete", [h("Surfs G-Land in Java")], [])
+    assert col.count_documents({"person": "Kelly Slater"}) == 2      # replaced, not duplicated
+    doc = col.find_one({"habit": "Surfs G-Land in Java"})
+    assert doc["kind"] == "athlete" and doc["category"] == "travel" and doc["person_slug"] == "kelly_slater"
+    col.insert_one({"_id": "gone:1", "person": "Gone", "person_slug": "gone"})
+    assert habits.sync_mongo(col) == 2
+    assert col.count_documents({"person_slug": "gone"}) == 0
+
+
+def test_mongo_failure_never_blocks_save(monkeypatch, tmp_path):
+    _use_tmp(monkeypatch, tmp_path)
+    monkeypatch.setattr(habits, "MIRROR_TO_MONGO", True)
+    monkeypatch.setattr(habits, "_mongo_disabled", False)
+    def boom():
+        raise RuntimeError("MONGODB_URI not set in .env")
+    monkeypatch.setattr(habits, "habits_collection", boom)
+    assert habits.save_habits("X", "other", [{"category": "fun", "habit": "Juggles"}], []) == (1, 0)
+    assert habits._mongo_disabled

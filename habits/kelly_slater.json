@@ -1,0 +1,543 @@
+{
+  "person": "Kelly Slater",
+  "kind": "athlete",
+  "sources": [
+    {
+      "title": "kelly_slater_fitness.md",
+      "url": ""
+    }
+  ],
+  "habits": [
+    {
+      "category": "routine",
+      "habit": "Kelly Slater wakes between 7 and 8 AM rather than early, because he prefers staying up late.",
+      "quote": "Wakes between 7-8 AM (not an early riser; prefers staying up late)",
+      "try_it": "Pick a wake window that fits your natural night-owl or early-bird rhythm instead of forcing a 5 AM start.",
+      "source": "kelly_slater_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "routine",
+      "habit": "Kelly Slater starts each morning with hot water and lemon to cleanse his body after sleep.",
+      "quote": "Starts with **hot water and lemon** to cleanse the body after sleep",
+      "try_it": "Drink a mug of hot water with lemon before anything else in the morning.",
+      "source": "kelly_slater_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "routine",
+      "habit": "Kelly Slater uses getting into the ocean as his morning activation, calling it the best way to wake up.",
+      "quote": "The best way to wake up\" — entering the ocean is his morning activation",
+      "try_it": "Wake yourself up with a cold swim, cold shower, or a walk outside instead of your phone.",
+      "source": "kelly_slater_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "routine",
+      "habit": "Kelly Slater targets 8 hours of sleep a night.",
+      "quote": "Targets 8 hours nightly",
+      "try_it": "Set a bedtime that leaves room for 8 hours before your alarm.",
+      "source": "kelly_slater_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "routine",
+      "habit": "Kelly Slater sleeps on a PEMF beamer mat and has red light therapy built into his sleep environment.",
+      "quote": "Uses PEMF beamer mat and red light therapy in sleep environment",
+      "try_it": "Make your bedroom a recovery space: dim warm light, no bright screens.",
+      "source": "kelly_slater_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "routine",
+      "habit": "When strictly food combining, Kelly Slater sleeps only about 6 hours and still has full energy all day.",
+      "quote": "reports sleeping only 6 hours per night with sustained high energy all day",
+      "try_it": "Notice how what you eat changes how much sleep you need.",
+      "source": "kelly_slater_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "travel",
+      "habit": "Kelly Slater spends 3-5 hours a day in the water when he is in Hawaii.",
+      "quote": "3-5 hours daily in water when in Hawaii",
+      "try_it": "On trips, choose places where the main activity is also your exercise.",
+      "source": "kelly_slater_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "travel",
+      "habit": "Kelly Slater goes to Malibu to train in Laird Hamilton and Gabby Reece's XPT program.",
+      "quote": "Participated in Laird Hamilton and Gabby Reece's XPT (Extreme Performance Training) in Malibu",
+      "try_it": "Plan a trip around a training camp or workshop with people you admire.",
+      "source": "kelly_slater_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fun",
+      "habit": "Kelly Slater plays golf regularly, and it has become a significant part of his current routine.",
+      "quote": "plays regularly; significant activity in his current routine",
+      "try_it": "Pick up a slower, social sport you can keep playing for decades.",
+      "source": "kelly_slater_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fun",
+      "habit": "Kelly Slater trains no-gi Brazilian jiu-jitsu and holds a blue belt.",
+      "quote": "Blue belt. Trains no-gi.",
+      "try_it": "Try a beginner jiu-jitsu class for a mix of exercise and humility.",
+      "source": "kelly_slater_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fun",
+      "habit": "Kelly Slater does occasional boxing training.",
+      "quote": "occasional training, not documented in detail",
+      "try_it": "Book an occasional boxing class to vary your workouts.",
+      "source": "kelly_slater_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fun",
+      "habit": "Kelly Slater designed and built his own artificial wave pool, the Surf Ranch in Lemoore, California, to practice on identical waves.",
+      "quote": "Designed and built his own artificial wave at Lemoore, California",
+      "try_it": "Set up a practice space where you can repeat the exact same drill over and over.",
+      "source": "kelly_slater_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "quirks",
+      "habit": "When surf conditions are excellent, Kelly Slater skips eating entirely so he can get straight into the water.",
+      "quote": "When conditions are excellent, skips eating entirely to get straight into the water",
+      "try_it": "When a rare good moment shows up, drop the routine and seize it.",
+      "source": "kelly_slater_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "quirks",
+      "habit": "Kelly Slater once collected 50 mini bananas from a fallen tree in Hawaii to freeze.",
+      "quote": "collected 50 mini bananas from a fallen tree in Hawaii to freeze",
+      "try_it": "Freeze fruit in bulk when it's abundant for smoothies later.",
+      "source": "kelly_slater_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "quirks",
+      "habit": "Kelly Slater asks for deep tissue massage so intense he tells them to go until he screams.",
+      "quote": "Go until I scream.",
+      "try_it": "",
+      "source": "kelly_slater_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "quirks",
+      "habit": "Kelly Slater reads every ingredient panel to avoid processed foods.",
+      "quote": "Processed foods — reads every ingredient panel",
+      "try_it": "Read the ingredient list before buying anything packaged.",
+      "source": "kelly_slater_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "quirks",
+      "habit": "Kelly Slater calls cold plunging the lazy man's way to work out.",
+      "quote": "calls it \"lazy man's way to work out",
+      "try_it": "Try a short cold shower as a low-effort daily challenge.",
+      "source": "kelly_slater_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "quirks",
+      "habit": "Kelly Slater practices grounding by touching the surface of the earth.",
+      "quote": "touching the surface of the earth is one of the healthiest things",
+      "try_it": "Walk barefoot on grass or sand for a few minutes a day.",
+      "source": "kelly_slater_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "Kelly Slater eats fruit-based breakfasts, especially smoothies.",
+      "quote": "Breakfast: fruit-based meals, particularly smoothies",
+      "try_it": "Make breakfast a fruit smoothie a few days a week.",
+      "source": "kelly_slater_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "Kelly Slater builds his smoothies on almond or coconut milk with frozen fruit, sprouts and greens.",
+      "quote": "Smoothie base: almond milk or coconut milk + frozen fruit + sprouts + greens",
+      "try_it": "Add a handful of greens to your fruit smoothie.",
+      "source": "kelly_slater_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "Kelly Slater sometimes has chia seeds soaked overnight in coconut water with berries and nuts for breakfast.",
+      "quote": "Chia seeds soaked overnight in coconut water with berries and nuts",
+      "try_it": "Soak chia seeds the night before for a grab-and-go breakfast.",
+      "source": "kelly_slater_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "Kelly Slater never mixes protein and carbs in the same meal.",
+      "quote": "**Never mix protein and carbs**",
+      "try_it": "Try one meal a day that is either protein with vegetables or carbs with vegetables, not both.",
+      "source": "kelly_slater_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "Kelly Slater doesn't mix citrus with non-acidic fruits.",
+      "quote": "Don't mix citrus with non-acidic fruits",
+      "try_it": "",
+      "source": "kelly_slater_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "Kelly Slater keeps meals simple and avoids eating too many different types of foods together.",
+      "quote": "Don't eat too many different types of foods together",
+      "try_it": "Keep a meal to a few ingredients and see how you feel.",
+      "source": "kelly_slater_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "Kelly Slater varies the type of protein he eats from day to day.",
+      "quote": "Vary protein types daily",
+      "try_it": "Rotate fish, beef, eggs and legumes across the week.",
+      "source": "kelly_slater_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "Kelly Slater uses coconut water as his primary hydration.",
+      "quote": "**Coconut water** — primary hydration",
+      "try_it": "",
+      "source": "kelly_slater_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "Kelly Slater carries almonds as a snack and has been seen eating them between competition heats.",
+      "quote": "carries as a snack; observed eating between competition heats",
+      "try_it": "Keep a bag of almonds with you for busy days.",
+      "source": "kelly_slater_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "Kelly Slater eats avocados between semifinals as a healthy fat source.",
+      "quote": "eaten between semifinals; healthy fat source",
+      "try_it": "Snack on avocado before a demanding afternoon.",
+      "source": "kelly_slater_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "Kelly Slater replaced most of his caffeine intake with kombucha.",
+      "quote": "**Kombucha tea** — replaced most caffeine intake",
+      "try_it": "Swap your afternoon coffee for a kombucha.",
+      "source": "kelly_slater_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "Kelly Slater sips fresh-pressed juices throughout the day.",
+      "quote": "**Fresh-pressed juices** — sipped throughout the day",
+      "try_it": "",
+      "source": "kelly_slater_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "Kelly Slater eats grass-fed, organic steak rather than being vegetarian.",
+      "quote": "eats grass-fed, organic beef",
+      "try_it": "When you eat red meat, choose grass-fed.",
+      "source": "kelly_slater_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "Kelly Slater eats fish tacos, which he calls a staple for surfers.",
+      "quote": "a staple for surfers",
+      "try_it": "",
+      "source": "kelly_slater_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "Kelly Slater eats kimchi as a fermented probiotic food.",
+      "quote": "**Kimchi** — fermented probiotic food",
+      "try_it": "Add a spoonful of kimchi or sauerkraut to a meal.",
+      "source": "kelly_slater_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "Kelly Slater mixes chia seeds into his morning tea.",
+      "quote": "mixed into morning tea",
+      "try_it": "",
+      "source": "kelly_slater_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "Kelly Slater avoids most grains, white flour, and gluten for the most part.",
+      "quote": "Most grains and white flour",
+      "try_it": "",
+      "source": "kelly_slater_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "Kelly Slater does water fasts of at least three days to get past the hard second day.",
+      "quote": "three days minimum to get past day two",
+      "try_it": "Only try extended fasting after talking to a doctor.",
+      "source": "kelly_slater_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "Kelly Slater has done 10-day Master Cleanse protocols with cayenne pepper tea.",
+      "quote": "Completed 10-day **Master Cleanse** protocols with cayenne pepper tea",
+      "try_it": "",
+      "source": "kelly_slater_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "Kelly Slater takes bee pollen for endurance and allergy reduction.",
+      "quote": "takes for endurance and allergy reduction",
+      "try_it": "",
+      "source": "kelly_slater_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "Kelly Slater uses hydrogen water tablets for antioxidant support and inflammation reduction.",
+      "quote": "**Hydrogen water tablets (H2 tablets)**",
+      "try_it": "",
+      "source": "kelly_slater_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "Kelly Slater uses surfing as his cardio instead of structured gym work.",
+      "quote": "this IS his cardio",
+      "try_it": "Make a sport you love your main cardio.",
+      "source": "kelly_slater_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "After competitions, Kelly Slater takes up to two weeks completely off surfing to recover.",
+      "quote": "After competitions, takes up to two weeks completely off surfing to recover",
+      "try_it": "Schedule a real rest week after a big push.",
+      "source": "kelly_slater_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "Kelly Slater does not go to the gym or lift heavy barbells.",
+      "quote": "No gym membership or regular gym attendance",
+      "try_it": "",
+      "source": "kelly_slater_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "Kelly Slater relies on push-ups as his primary strength exercise.",
+      "quote": "Push-ups (documented as primary strength exercise)",
+      "try_it": "Do a set of max push-ups a few times a week.",
+      "source": "kelly_slater_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "Kelly Slater does underwater pool work with weights, like dumbbell walks on the pool floor and underwater lunges.",
+      "quote": "dumbbell walks on pool floor, underwater lunges",
+      "try_it": "",
+      "source": "kelly_slater_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "Kelly Slater follows an XPT sequence of breathwork, pool exercises, ice bath, beach workout, then nutrition guidance.",
+      "quote": "XPT format: breathwork → pool exercises → ice bath → beach workout → nutrition guidance",
+      "try_it": "",
+      "source": "kelly_slater_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "Kelly Slater does Wim Hof breathing, then an ice bath, then max push-ups.",
+      "quote": "Combined with Wim Hof breathing → ice bath immersion → max push-ups protocol",
+      "try_it": "",
+      "source": "kelly_slater_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "Kelly Slater gets deep tissue massage multiple times a week.",
+      "quote": "**Deep tissue massage** — multiple times weekly",
+      "try_it": "Use a foam roller a few times a week.",
+      "source": "kelly_slater_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "After massage, Kelly Slater takes a hot bath or sauna with electrolytes and then stretches.",
+      "quote": "**Hot baths/sauna post-massage** with electrolyte supplementation",
+      "try_it": "Follow a hard day with a hot bath and a glass of electrolytes.",
+      "source": "kelly_slater_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "Kelly Slater stretches multiple times per week, combined with breathwork.",
+      "quote": "Multiple times per week, seamlessly combined with breathwork",
+      "try_it": "Pair your stretching with slow breathing.",
+      "source": "kelly_slater_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "Kelly Slater does yoga as one of his regular activities.",
+      "quote": "Listed among his regular activities alongside surfing, BJJ, boxing, and golf",
+      "try_it": "",
+      "source": "kelly_slater_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "Kelly Slater goes beach running occasionally, without structure.",
+      "quote": "**Beach running** — occasional, not structured",
+      "try_it": "",
+      "source": "kelly_slater_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "work",
+      "habit": "Kelly Slater did Wim Hof breathing before a competition heat to prepare his nervous system.",
+      "quote": "Was publicly spotted doing it before his Round 4 heat at the Fiji Pro",
+      "try_it": "Do a few minutes of breathwork before a big meeting or presentation.",
+      "source": "kelly_slater_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "work",
+      "habit": "Kelly Slater uses his wave pool to train specific maneuvers without waiting for ocean conditions.",
+      "quote": "Enables targeted training on specific maneuvers without waiting for ocean conditions",
+      "try_it": "Isolate one skill and drill it in a controlled setting.",
+      "source": "kelly_slater_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "mindset",
+      "habit": "Kelly Slater deliberately under-trains, believing longevity means not overdoing it.",
+      "quote": "My theory on longevity is like 'don't overdo it'.",
+      "try_it": "Stop a workout while you still have something left.",
+      "source": "kelly_slater_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "mindset",
+      "habit": "Kelly Slater tries to make the healthiest foods the ones he enjoys.",
+      "quote": "If you can get yourself into a pattern where the best, healthiest foods are the things you enjoy, your life is going to be better",
+      "try_it": "Find healthy dishes you genuinely love and repeat them.",
+      "source": "kelly_slater_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "mindset",
+      "habit": "Kelly Slater uses jiu-jitsu to stay humble and work out insecurities.",
+      "quote": "If you have insecurities, they get worked out on the mat.",
+      "try_it": "Do something regularly where you're a beginner.",
+      "source": "kelly_slater_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "mindset",
+      "habit": "Kelly Slater frames his health practices as a positive addiction.",
+      "quote": "I just got addicted to something healthy",
+      "try_it": "",
+      "source": "kelly_slater_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "mindset",
+      "habit": "Kelly Slater sets a long-range goal of being healthy enough to get barreled at Backdoor at 90.",
+      "quote": "I wanna be healthy and get barreled at Backdoor when I'm 90 years old.",
+      "try_it": "Name one thing you want to still be doing at 90.",
+      "source": "kelly_slater_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "mindset",
+      "habit": "Kelly Slater treats his health as the most important thing he owns when choosing what to eat.",
+      "quote": "Your health is the most important thing you own. Think about that the next time you eat junk.",
+      "try_it": "",
+      "source": "kelly_slater_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    }
+  ]
+}
