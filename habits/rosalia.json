@@ -1,0 +1,500 @@
+{
+  "person": "Rosalía",
+  "kind": "artist",
+  "sources": [
+    {
+      "title": "rosalia_interviews_raw.md",
+      "url": ""
+    },
+    {
+      "title": "NPR (via WUSF), 2022",
+      "url": "https://www.wusf.org/2022-04-24/rosalia-is-unafraid-to-pull-from-every-corner-of-the-world"
+    },
+    {
+      "title": "Ara, 2026",
+      "url": "https://en.ara.cat/food/10-restaurants-in-barcelona-that-rosalia-likes_1_5708034.html"
+    },
+    {
+      "title": "Japan National Tourism Organization",
+      "url": "https://www.japan.travel/es/es/blog/rosalia-y-su-amor-por-japon-el-escenario-de-la-fiebre-motomami/"
+    },
+    {
+      "title": "El Independiente, 2023",
+      "url": "https://www.elindependiente.com/?p=3082794"
+    },
+    {
+      "title": "Hola, 2023",
+      "url": "https://www.hola.com/us/celebrities/20230103539717/rosalia-and-rauw-alejandro-welcomed-2023-in-japan"
+    }
+  ],
+  "habits": [
+    {
+      "category": "travel",
+      "habit": "Tokyo is the one city Rosalía keeps going back to whenever she can, whether for a romantic trip, work or sightseeing, because it feels safe, respectful and sensitive.",
+      "quote": "Es increíble, es un sitio que te da la sensación de seguridad, de que puedes estar ahí tan tranquilo. De mucha unidad. De mucho respeto. De sensibilidad",
+      "try_it": "Find one city that calms you and go back to it instead of always chasing new places.",
+      "source": "El Independiente, 2023",
+      "url": "https://www.elindependiente.com/?p=3082794",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "travel",
+      "habit": "She and Rauw Alejandro spent the 2022-23 New Year holidays in Japan with a group of friends, singing karaoke and enjoying Japanese food and drinks.",
+      "quote": "The famous couple took to social media to share how they were spending their holidays in Japan alongside a group of friends.",
+      "try_it": "Ring in the New Year somewhere new with friends and a karaoke night.",
+      "source": "Hola, 2023",
+      "url": "https://www.hola.com/us/celebrities/20230103539717/rosalia-and-rauw-alejandro-welcomed-2023-in-japan",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "travel",
+      "habit": "Japan has repeatedly fed her music and image, from a Shibuya karaoke reference to the song 'Sakura' and 'Chicken Teriyaki' on Motomami.",
+      "quote": "Un karaoke en Shibuya, el término sakura y la salsa teriyaki, son algunas de las referencias japonesas que la artista ha tomado para crear auténticos hits.",
+      "try_it": "Bring back one idea from each trip and actually use it in your work or hobby.",
+      "source": "Japan National Tourism Organization",
+      "url": "https://www.japan.travel/es/es/blog/rosalia-y-su-amor-por-japon-el-escenario-de-la-fiebre-motomami/",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "travel",
+      "habit": "Long stays in Miami, Los Angeles, New York, Puerto Rico and the Dominican Republic shaped the sound of Motomami and even how she writes in Spanglish.",
+      "quote": "If I didn't travel and if I didn't spend so much time in Miami, in Los Angeles, New York and then Puerto Rico, Républica Dominicana — all of that really affected the way this album sounds",
+      "try_it": "Stay somewhere long enough to shop and run errands like a local.",
+      "source": "NPR (via WUSF), 2022",
+      "url": "https://www.wusf.org/2022-04-24/rosalia-is-unafraid-to-pull-from-every-corner-of-the-world",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "travel",
+      "habit": "She says she loves the United States and that spending time there changes the way she makes music.",
+      "quote": "[The U.S.] is such a different place and I love it. I think it changes the way I make music.",
+      "try_it": "",
+      "source": "NPR (via WUSF), 2022",
+      "url": "https://www.wusf.org/2022-04-24/rosalia-is-unafraid-to-pull-from-every-corner-of-the-world",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fun",
+      "habit": "Rosalía can listen to boleros for hours.",
+      "quote": "I love boleros. I can listen to boleros for hours.",
+      "try_it": "Put on a bolero playlist for a long, slow evening.",
+      "source": "Billboard — Rosalía Talks New Album Motomami, Being In Love and Cooking (2022)",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fun",
+      "habit": "In Tokyo her go-to shop is the Don Quijote discount store, where she went in the early hours after finishing the 'Tuya' video shoot and bought a Hello Kitty towel.",
+      "quote": "Se llama Don Quijote, tienen un montón de plantas y un montón de cosas. Me compré una toalla con la Hello Kitty y cosas así",
+      "try_it": "On trips, hit a big local everyday store, not just tourist shops.",
+      "source": "El Independiente, 2023",
+      "url": "https://www.elindependiente.com/?p=3082794",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fun",
+      "habit": "When back in Barcelona she eats at classic spots such as the Gothic Quarter tapas bar La Palma and Rafa Zafra's seafood restaurant Estimar, where she posed with the whole team.",
+      "quote": "Rosalía knows it well; it is one of the most charismatic Catalan cuisine establishments in the Gothic Quarter.",
+      "try_it": "Keep a short list of hometown restaurants you return to every visit.",
+      "source": "Ara, 2026",
+      "url": "https://en.ara.cat/food/10-restaurants-in-barcelona-that-rosalia-likes_1_5708034.html",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "quirks",
+      "habit": "Rosalía pays close attention to the sound of people's voices when they talk, reading a lot of information from it.",
+      "quote": "When I hear someone talk, when I hear someone communicate, the sound",
+      "try_it": "Next conversation, notice the texture of someone's voice, not just their words.",
+      "source": "The FADER — Rosalía's Real Magic (2019)",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "quirks",
+      "habit": "Rosalía loves very old, gravelly, deep, metallic and velvety voices.",
+      "quote": "I love voices that are very old, very gravelly, very deep.",
+      "try_it": "",
+      "source": "The FADER — Rosalía's Real Magic (2019)",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "After losing her voice at 16 and having vocal surgery, Rosalía spent a year in rehabilitation just listening to music, and learned to really listen.",
+      "quote": "For a whole year, I was in rehabilitation, just listening to music.",
+      "try_it": "During an injury break, deepen a related skill you can still practice.",
+      "source": "rosalia_interviews_raw.md (Additional Quotes)",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "work",
+      "habit": "Rosalía often gets melodies at bedtime, when she is about to fall asleep and starts relaxing.",
+      "quote": "It's more like I'm about to go to sleep, and start getting relaxed, the melody appears.",
+      "try_it": "Keep a voice memo app or notebook by the bed to catch ideas that show up as you drift off.",
+      "source": "PAPER Magazine — Rosalía Talks El Mal Querer and Pedro Almodovar",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "work",
+      "habit": "Rosalía plays the bass lines and chooses the chords herself when building songs.",
+      "quote": "I'm playing the bass lines... I'm choosing the chords.",
+      "try_it": "Do the foundational parts of your project yourself instead of delegating them.",
+      "source": "PAPER Magazine — Rosalía Talks El Mal Querer and Pedro Almodovar",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "work",
+      "habit": "Rosalía has no fixed starting point for a song: sometimes it begins with lyrics, sometimes melody, sometimes production.",
+      "quote": "Sometimes it's the lyrics, sometimes it's melody, sometimes it's the production.",
+      "try_it": "Start a project from whichever piece is alive for you today, not a fixed order.",
+      "source": "PAPER Magazine — Rosalía Talks El Mal Querer and Pedro Almodovar",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "work",
+      "habit": "While making Motomami, Rosalía worked 16-hour days for months on end.",
+      "quote": "It would be 16 hours a day, for months and months and months.",
+      "try_it": "",
+      "source": "Hola / Pitchfork — Rosalía opens up about how she makes music (2022)",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "work",
+      "habit": "Rosalía judges music by one test: whether it gives you goosebumps.",
+      "quote": "Does it give you goosebumps?",
+      "try_it": "Use a gut-level physical reaction as your final check on your own work.",
+      "source": "Hola / Pitchfork — Rosalía opens up about how she makes music (2022)",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "work",
+      "habit": "Rosalía enters the studio with loose concepts or hopes ('ilusiones') for how a song should feel rather than a rigid plan of how it must sound.",
+      "quote": "I try to not have a specific idea of how a song must sound.",
+      "try_it": "Go into creative work with a feeling you want to hit, not a fixed blueprint.",
+      "source": "Billboard — Women In Music: Producer Of The Year (2022)",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "work",
+      "habit": "Rosalía approached learning music production like a game because she felt she wasn't good enough.",
+      "quote": "I always felt that I wasn't good enough, so I would treat it more like a game.",
+      "try_it": "Turn an intimidating new skill into play to lower the pressure.",
+      "source": "Billboard — Women In Music: Producer Of The Year (2022)",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "work",
+      "habit": "Rosalía learned to make beats herself so she could do it whenever she needed to.",
+      "quote": "I wanted to learn how to make a beat because when the time came that I needed to do it, I would be able to do it.",
+      "try_it": "Learn the basics of the tasks you usually depend on others for.",
+      "source": "Billboard — Women In Music: Producer Of The Year (2022)",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "work",
+      "habit": "Rosalía records a huge number of vocal takes; most keepers are not the first take.",
+      "quote": "I've recorded a thousand vocals",
+      "try_it": "Expect to redo things many times; the first try is rarely the final one.",
+      "source": "Rolling Stone — Rosalía on 'Motomami' (2022)",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "work",
+      "habit": "Rosalía treats her voice as an instrument and experiments with making it sound saturated or fragile.",
+      "quote": "How can I make this vocal sound really fragile?",
+      "try_it": "Ask 'how could this be more extreme in either direction?' about your own work.",
+      "source": "Rolling Stone — Rosalía on 'Motomami' (2022)",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "work",
+      "habit": "Rosalía insists on absolute control over her music rather than depending on someone else to make it.",
+      "quote": "I wanted absolute control to develop whatever was in my head.",
+      "try_it": "",
+      "source": "Billboard — Cover Story: Why Everybody's Betting Big on Rosalía (2019)",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "work",
+      "habit": "Rosalía makes the kind of music she herself likes to listen to.",
+      "quote": "I make music I like to listen to.",
+      "try_it": "Make the thing you would want to consume yourself.",
+      "source": "Rolling Stone — Rosalía on 'Motomami' (2022)",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "work",
+      "habit": "Rosalía treats studio mistakes as openings to new possibilities rather than errors to fix.",
+      "quote": "Many times in the studio, a mistake brings with it a new possibility, opens a new path.",
+      "try_it": "Before undoing a mistake, ask whether it points somewhere interesting.",
+      "source": "rosalia_interviews_raw.md (Additional Quotes)",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "work",
+      "habit": "For Lux, Rosalía spent many hours at the piano refining arrangements over almost a year.",
+      "quote": "The arrangements took almost a year to finish, many hours at the piano, refining everything.",
+      "try_it": "",
+      "source": "Remezcla — With 'LUX,' Rosalía Turns Her Vision Towards a Heavenly Realm (2025)",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "work",
+      "habit": "Rosalía spent a year writing only lyrics for Lux, then another year arranging and going back to retouch the lyrics.",
+      "quote": "It took me a year to write just the lyrics for this album",
+      "try_it": "Plan a revision pass where you return to earlier work after time away.",
+      "source": "Billboard — Lux Cover Story (2025)",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "work",
+      "habit": "Rosalía writes songs differently from letters: a lyric has to sound good.",
+      "quote": "It has to sound good.",
+      "try_it": "Read your writing aloud to check how it sounds, not just what it says.",
+      "source": "Billboard — Lux Cover Story (2025)",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "work",
+      "habit": "When writing in languages she doesn't speak, Rosalía writes, scratches out and sends lines to someone who helps her translate.",
+      "quote": "It took a lot of writing and scratching it and sending it to someone who would help me translate.",
+      "try_it": "",
+      "source": "Billboard — Lux Cover Story (2025)",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "work",
+      "habit": "Rosalía approaches lyrics the same way in every language and treats writing them like solving a puzzle.",
+      "quote": "It was like solving a puzzle.",
+      "try_it": "Frame a hard writing task as a puzzle to solve.",
+      "source": "Remezcla — With 'LUX,' Rosalía Turns Her Vision Towards a Heavenly Realm (2025)",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "work",
+      "habit": "Rosalía chooses languages like instruments or colors for a song.",
+      "quote": "Languages are like musical colors, like instruments you can choose.",
+      "try_it": "",
+      "source": "Billboard — Cover Story: Why Everybody's Betting Big on Rosalía (2019)",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "work",
+      "habit": "For Lux, Rosalía made a promise to herself to finish every thought and take every song all the way to the end.",
+      "quote": "I promised myself I was gonna make an album where I was going to finish the thought",
+      "try_it": "Make yourself a promise to fully finish one idea instead of leaving it half-done.",
+      "source": "Billboard — Lux Cover Story (2025)",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "work",
+      "habit": "Rosalía pushes to see equal numbers of men and women in her recording sessions.",
+      "quote": "I'll never get tired of fighting until I see equal numbers of men and women in a recording session.",
+      "try_it": "",
+      "source": "Dazed — Rosalía is the Catalan star reshaping the sound of global pop (2018)",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "work",
+      "habit": "Rosalía avoids formulas when making music.",
+      "quote": "I'm not interested at all in any formula.",
+      "try_it": "",
+      "source": "Hola / Pitchfork — Rosalía opens up about how she makes music (2022)",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "work",
+      "habit": "Rosalía believes no sound is off-limits for her music.",
+      "quote": "There's never a sound that I think I can't use in my music.",
+      "try_it": "",
+      "source": "rosalia_interviews_raw.md (Additional Quotes)",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "work",
+      "habit": "When singing flamenco, Rosalía absorbs each palo's rhythmic pattern and floats or 'surfs' above the rhythm.",
+      "quote": "You have to be floating above the rhythm. You have to be almost surfing atop it.",
+      "try_it": "",
+      "source": "Tom Tom Magazine — Rosalía: Flamenco and her Fire (2017)",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "work",
+      "habit": "Rosalía made El Mal Querer with El Guincho in his Barcelona apartment.",
+      "quote": "Album recorded at his Barcelona apartment.",
+      "try_it": "Big work doesn't need a fancy space; a friend's apartment can be the studio.",
+      "source": "rosalia_interviews_raw.md (Vocabulary Synthesis)",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "mindset",
+      "habit": "Rosalía sees freedom and creating as feeding each other.",
+      "quote": "I need to feel free to create and I need to create in order to feel free.",
+      "try_it": "",
+      "source": "Billboard — Rosalía Talks New Album Motomami, Being In Love and Cooking (2022)",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "mindset",
+      "habit": "Rosalía uses honesty as a filter: anything not honest is cut from the album.",
+      "quote": "Anything that is not honest, it's not in the album.",
+      "try_it": "Cut anything from your work you don't truly mean.",
+      "source": "Billboard — Rosalía Talks New Album Motomami, Being In Love and Cooking (2022)",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "mindset",
+      "habit": "Rosalía constantly asks herself how she can be freer, seeing fear as a creative's biggest enemy.",
+      "quote": "Fear, or whatever the opposite of freedom is, is the biggest enemy for a creative.",
+      "try_it": "Ask 'how can I be freer here?' when you feel stuck.",
+      "source": "Billboard — Women In Music: Producer Of The Year (2022)",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "mindset",
+      "habit": "Rosalía refuses to be motivated by money, pleasure or power.",
+      "quote": "Money, pleasure, or power don't inspire me.",
+      "try_it": "",
+      "source": "Elle (via Ara.cat) — Money, pleasure, or power don't inspire me",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "mindset",
+      "habit": "Rosalía accepts dark, difficult phases as necessary for creative growth.",
+      "quote": "For a seed to grow, darkness is needed.",
+      "try_it": "Treat a slow, hard stretch as the gestation period, not a failure.",
+      "source": "Elle (via Ara.cat) — Money, pleasure, or power don't inspire me",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "mindset",
+      "habit": "Rosalía lets her sound change as she changes instead of sticking to what she did before.",
+      "quote": "It doesn't make sense to stay stuck to what I did before.",
+      "try_it": "",
+      "source": "rosalia_interviews_raw.md (Additional Quotes)",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "mindset",
+      "habit": "Rosalía refuses to rank music as better or worse, right or wrong.",
+      "quote": "this is right, this is wrong, this is better, this is worse.",
+      "try_it": "Drop guilty pleasures: enjoy what you like without ranking it.",
+      "source": "Hola / Pitchfork — Rosalía opens up about how she makes music (2022)",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "mindset",
+      "habit": "Rosalía defines success as freedom.",
+      "quote": "Success, for me, is freedom.",
+      "try_it": "Write your own one-line definition of success.",
+      "source": "Billboard — Lux Cover Story (2025)",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "mindset",
+      "habit": "Rosalía sees producing as requiring humility because you are constantly testing ideas.",
+      "quote": "Producing also requires humility because you're constantly testing out ideas.",
+      "try_it": "",
+      "source": "Billboard — Women In Music: Producer Of The Year (2022)",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "mindset",
+      "habit": "Rosalía's rule as a producer is to follow her intuition, make decisions and take risks.",
+      "quote": "My homework as a producer is to follow my intuition. It's to make decisions and take risks.",
+      "try_it": "",
+      "source": "Billboard — Women In Music: Producer Of The Year (2022)",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "mindset",
+      "habit": "Rosalía sees making records as her way of giving back to God for her blessings.",
+      "quote": "what better way to give back than by making a record?",
+      "try_it": "Find a way to give thanks through the thing you make.",
+      "source": "Remezcla — With 'LUX,' Rosalía Turns Her Vision Towards a Heavenly Realm (2025)",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "mindset",
+      "habit": "Rosalía has had a very personal relationship with spirituality since childhood.",
+      "quote": "Since I was a kid, I've always had a very personal relationship with spirituality.",
+      "try_it": "",
+      "source": "Billboard — Lux Cover Story (2025)",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "mindset",
+      "habit": "Rosalía accepts that many people won't connect with her music because it is a radical, personal proposal.",
+      "quote": "I understand that a lot of people can't connect with my music",
+      "try_it": "Accept that personal work won't land with everyone.",
+      "source": "The FADER — Rosalía's Real Magic (2019)",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "mindset",
+      "habit": "Rosalía treats experimenting as a necessity of how she lives.",
+      "quote": "I am experimental. It's a necessity for me.",
+      "try_it": "",
+      "source": "The FADER — Rosalía's Real Magic (2019)",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "mindset",
+      "habit": "Rosalía always has a clear vision and feels compelled to realize it.",
+      "quote": "I always have a clear vision, and I always have to realize it.",
+      "try_it": "",
+      "source": "The FADER — Rosalía's Real Magic (2019)",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "mindset",
+      "habit": "Rosalía lets others decide what genre her work belongs to.",
+      "quote": "I'd rather let others decide where it belongs when they hear it.",
+      "try_it": "Stop worrying about how to label what you do.",
+      "source": "Remezcla — With 'LUX,' Rosalía Turns Her Vision Towards a Heavenly Realm (2025)",
+      "url": "",
+      "added": "2026-12-09"
+    }
+  ]
+}

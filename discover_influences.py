@@ -8,6 +8,8 @@ Thorough pipeline:
   5. Feed all content to Claude → extract influence artists + specific tracks/albums
   6. For each influence artist, run a multi-query Spotify sampler
   7. Build a playlist "[Artist] — Influences"
+  8. Research the artist's habits (routine, travel, hosting, quirks...) into
+     habits/ — see habits.py. Skip with --no-habits.
 
 Usage:
     python3 discover_influences.py "Jamie xx"
@@ -552,6 +554,8 @@ def main():
                     help="Use Deepgram Nova-2 for YouTube transcription")
     ap.add_argument("--bright-data", action="store_true",
                     help="Use Bright Data as fallback for blocked articles")
+    ap.add_argument("--no-habits", action="store_true",
+                    help="Skip the habits research (habits.py) for this artist")
     ap.add_argument("--save-research", action="store_true",
                     help="Save raw research content to a JSON file")
     args = ap.parse_args()
@@ -603,6 +607,21 @@ def main():
     print(f"\n  Extracting influences via Claude Sonnet ({total_content:,} chars of content)...")
     influences = extract_influences_with_llm(artist, articles, transcripts)
     print(f"    → {len(influences)} influence artists identified")
+
+    # --- Step 4b: habits (reuses the content already fetched) ---
+    if not args.no_habits:
+        import habits
+        docs = [a for a in articles if a.get("text")] + \
+               [{"title": t["title"], "url": "", "text": t["text"]}
+                for t in transcripts if t.get("text")]
+        try:
+            habits.research_person(artist, "artist", extra_docs=docs,
+                                   use_bright_data=args.bright_data,
+                                   use_deepgram=args.deepgram,
+                                   youtube=not args.no_youtube)
+            habits.export_markdown()
+        except Exception as e:
+            print(f"  habits research failed ({e}) — playlist continues", file=sys.stderr)
 
     if not influences:
         print("\nNo influences found. Try different search terms or check SERP results.")

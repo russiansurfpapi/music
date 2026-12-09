@@ -1,0 +1,643 @@
+{
+  "person": "Cristiano Ronaldo",
+  "kind": "athlete",
+  "sources": [
+    {
+      "title": "ronaldo_fitness.md",
+      "url": ""
+    },
+    {
+      "title": "Khaleej Times, 2019",
+      "url": "https://www.khaleejtimes.com/sport/local/unstoppable-ronaldo-wins-globe-soccer-award-in-dubai"
+    },
+    {
+      "title": "Greek Reporter, 2025",
+      "url": "https://greekreporter.com/2025/07/12/cristiano-ronaldo-vacation-greece-luxury-yacht/"
+    },
+    {
+      "title": "¡HOLA!, 2024",
+      "url": "https://www.hola.com/actualidad/20240102245979/georgina-y-ronaldo-nochevieja-en-madeira/"
+    },
+    {
+      "title": "Goal, 2025",
+      "url": "https://www.goal.com/en-au/lists/cristiano-ronaldo-quiet-holiday-yacht-mallocra-georgina-rodriguez-al-nassr-return/blt59a74d2d2340777c"
+    },
+    {
+      "title": "Euro Weekly News, 2020",
+      "url": "https://euroweeklynews.com/2020/08/20/ronaldo-says-goodbye-to-spain-after-spending-weeks-cruising-the-mediterranean-on-his-super-yacht/"
+    },
+    {
+      "title": "¡HOLA!, 2020",
+      "url": "https://www.hola.com/actualidad/20200502167085/cristiano-ronaldo-madeira-hijo/"
+    },
+    {
+      "title": "DNotícias, 2020",
+      "url": "https://www.dnoticias.pt/2020/3/9/65654-ronaldo-ja-relaxa-com-a-familia-em-casa-no-funchal/"
+    }
+  ],
+  "habits": [
+    {
+      "category": "routine",
+      "habit": "Ronaldo gets up at 6 AM every day.",
+      "quote": "Rises at 6 AM every day",
+      "try_it": "Pick one fixed wake time and keep it seven days a week.",
+      "source": "ronaldo_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "routine",
+      "habit": "Ronaldo sleeps in a main nighttime block of about 7 hours plus 1-2 strategic naps timed around training and meals.",
+      "quote": "Now prioritizes a main block of nighttime sleep (~7 hours) supplemented by 1-2 strategic naps",
+      "try_it": "Add one short planned nap on hard days instead of pushing through.",
+      "source": "ronaldo_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "routine",
+      "habit": "Ronaldo structures his sleep in 90-minute cycles, each a complete light-deep-REM phase.",
+      "quote": "The system uses multiple 90-minute cycles, some consecutive at night, supplemented by strategic daytime naps.",
+      "try_it": "Set your alarm for a multiple of 90 minutes after you fall asleep.",
+      "source": "ronaldo_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "routine",
+      "habit": "Ronaldo uses no screens before bed.",
+      "quote": "No screens before bed",
+      "try_it": "Leave the phone outside the bedroom.",
+      "source": "ronaldo_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "routine",
+      "habit": "Ronaldo avoids late-night gaming or other distractions.",
+      "quote": "No late-night gaming or distractions (confirmed by chef Barone)",
+      "try_it": "Set a cutoff hour for games and streaming.",
+      "source": "ronaldo_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "routine",
+      "habit": "Ronaldo does ab exercises either upon waking or before sleep as a daily non-negotiable.",
+      "quote": "doing ab exercises upon waking or before sleep as a daily non-negotiable",
+      "try_it": "Do a few minutes of core work right after getting up.",
+      "source": "ronaldo_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "travel",
+      "habit": "Ronaldo goes to mountain locations such as the Madrid sierra and Switzerland for altitude training.",
+      "quote": "Mountain locations (Madrid sierra, Switzerland) for natural EPO boost",
+      "try_it": "Plan an active hiking trip in the mountains.",
+      "source": "ronaldo_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "travel",
+      "habit": "Spends summer holidays cruising the Mediterranean on his own yacht with Georgina and the children, stopping in Mallorca, Menorca, Ibiza, Monaco and Saint-Tropez for watersports and snorkelling.",
+      "quote": "Ronaldo has spent his summer travelling the seas of Mallorca, Menorca, el literal del a Sierra de Tramuntana and Ibiza, practising watersports and snorkelling with his family.",
+      "try_it": "Rent a boat for a day and snorkel along a stretch of coast.",
+      "source": "Euro Weekly News, 2020",
+      "url": "https://euroweeklynews.com/2020/08/20/ronaldo-says-goodbye-to-spain-after-spending-weeks-cruising-the-mediterranean-on-his-super-yacht/",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "travel",
+      "habit": "In summer 2025 he again started his break with the family on a yacht off Mallorca.",
+      "quote": "Ronaldo was spotted relaxing on a private yacht with Georgina Rodriguez off the coast of Mallorca .",
+      "try_it": "",
+      "source": "Goal, 2025",
+      "url": "https://www.goal.com/en-au/lists/cristiano-ronaldo-quiet-holiday-yacht-mallocra-georgina-rodriguez-al-nassr-return/blt59a74d2d2340777c",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "travel",
+      "habit": "After Mallorca he takes his yacht, the CG MARE, to the Greek islands, including Evia, Skiathos and Skopelos, and had earlier holidayed in Messenia.",
+      "quote": "After spending part of his summer vacation in Mallorca , Cristiano Ronaldo has chosen Greece as his next destination.",
+      "try_it": "Split a summer trip between two island groups instead of one resort.",
+      "source": "Greek Reporter, 2025",
+      "url": "https://greekreporter.com/2025/07/12/cristiano-ronaldo-vacation-greece-luxury-yacht/",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "travel",
+      "habit": "Goes back to his home island of Madeira with Georgina and the kids, relaxing by the pool at his house overlooking the port of Funchal.",
+      "quote": "tendo já aproveitado o clima ameno para banhos de piscina e brincadeiras com os filhos",
+      "try_it": "",
+      "source": "DNotícias, 2020",
+      "url": "https://www.dnoticias.pt/2020/3/9/65654-ronaldo-ja-relaxa-com-a-familia-em-casa-no-funchal/",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "travel",
+      "habit": "Goes to Dubai almost every late December for the Globe Soccer Awards and says he loves coming there.",
+      "quote": "It's such a wonderful place. I love coming to Dubai.",
+      "try_it": "",
+      "source": "Khaleej Times, 2019",
+      "url": "https://www.khaleejtimes.com/sport/local/unstoppable-ronaldo-wins-globe-soccer-award-in-dubai",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fun",
+      "habit": "Ronaldo swims recreationally at home, often with his son.",
+      "quote": "Swims recreationally at home, often with his son",
+      "try_it": "Turn a family pool trip into your easy recovery day.",
+      "source": "ronaldo_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fun",
+      "habit": "Hikes Madeira's mountain trails with his eldest son and posts it as discovering his island.",
+      "quote": "Discovering my island with the best company",
+      "try_it": "Take your kid or a friend on a hike in the place you grew up.",
+      "source": "¡HOLA!, 2020",
+      "url": "https://www.hola.com/actualidad/20200502167085/cristiano-ronaldo-madeira-hijo/",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "hosting",
+      "habit": "Rang in 2024 on Madeira with his whole family (his mother, sisters and brother) at a fireworks dinner.",
+      "quote": "Cristiano Ronaldo y Georgina Rodríguez han querido despedir el año en la tierra del futbolista portugués, en la isla de Madeira.",
+      "try_it": "Bring the whole extended family together in your hometown for New Year.",
+      "source": "¡HOLA!, 2024",
+      "url": "https://www.hola.com/actualidad/20240102245979/georgina-y-ronaldo-nochevieja-en-madeira/",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "quirks",
+      "habit": "Ronaldo sleeps in the fetal position on his sleep coach's recommendation.",
+      "quote": "Sleeps in fetal position (Littlehales recommendation)",
+      "try_it": "",
+      "source": "ronaldo_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "quirks",
+      "habit": "Ronaldo eats nothing before matches, skipping the pre-match meal teammates eat.",
+      "quote": "No food before matches.",
+      "try_it": "",
+      "source": "ronaldo_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "quirks",
+      "habit": "Ronaldo has a home cryotherapy chamber at -110°C to -130°C, which is described as his favorite recovery method.",
+      "quote": "Described as \"his favorite recovery method",
+      "try_it": "Try a short cold shower after a hard workout.",
+      "source": "ronaldo_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "Ronaldo eats about 3,200 calories spread over 6 meals, one every 3-4 hours.",
+      "quote": "~3,200 calories across 6 meals, every 3-4 hours",
+      "try_it": "Eat smaller meals at regular intervals.",
+      "source": "ronaldo_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "Ronaldo eats the same breakfast every day: avocado, eggs and coffee with no sugar.",
+      "quote": "Avocado, coffee (no sugar ever), eggs. Simple, consistent, never varies.",
+      "try_it": "Settle on one simple default breakfast.",
+      "source": "ronaldo_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "Ronaldo's lunch is lean chicken or fish with vegetables and black or red rice, never white rice.",
+      "quote": "Black or red rice (never white rice).",
+      "try_it": "Swap white rice for black or red rice.",
+      "source": "ronaldo_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "Ronaldo eats a light, early dinner such as salmon or cod with spinach, lemon, olive oil and black rice.",
+      "quote": "Lean salmon or cod, fresh spinach, lemon, extra virgin olive oil, black rice.",
+      "try_it": "Make dinner the lightest meal of the day.",
+      "source": "ronaldo_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "Ronaldo eats his last meal as early as possible so he never goes to bed on a full stomach.",
+      "quote": "Last meal eaten as early as possible — never goes to bed with a full stomach",
+      "try_it": "Finish eating a few hours before bed.",
+      "source": "ronaldo_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "Ronaldo's signature dish is traditional Portuguese bacalhau à Brás.",
+      "quote": "(salt cod with eggs, onions, potatoes)",
+      "try_it": "Learn one traditional dish from your home region.",
+      "source": "ronaldo_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "Ronaldo eats liver and organ meats as superfoods.",
+      "quote": "Liver and organ meats (\"superfoods\")",
+      "try_it": "",
+      "source": "ronaldo_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "Ronaldo eats sushi occasionally.",
+      "quote": "Sushi (occasional)",
+      "try_it": "",
+      "source": "ronaldo_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "Ronaldo eats no sugar at all, not even in his coffee.",
+      "quote": "Not even in coffee. Ever.",
+      "try_it": "Drink your coffee unsweetened for a month.",
+      "source": "ronaldo_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "Ronaldo has not drunk alcohol in over 20 years, including socially and on vacation.",
+      "quote": "Zero. Not socially, not on vacation, not during holidays. 20+ years.",
+      "try_it": "Try a full alcohol-free month, holidays included.",
+      "source": "ronaldo_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "Ronaldo eats no pasta or bread and gets his carbohydrates from vegetables.",
+      "quote": "If he needs carbohydrates, he gets them from vegetables.",
+      "try_it": "Replace one bread or pasta serving with vegetables.",
+      "source": "ronaldo_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "Ronaldo keeps dairy out of his performance diet.",
+      "quote": "No milk, no cheese, no yogurt in the performance diet",
+      "try_it": "",
+      "source": "ronaldo_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "Ronaldo drinks no soft drinks of any kind.",
+      "quote": "No cola, no fizzy drinks of any kind",
+      "try_it": "Replace soda with water or sparkling water.",
+      "source": "ronaldo_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "Ronaldo avoids anything from a jar or package and has sauces made from scratch.",
+      "quote": "Made from scratch only, no pre-packaged anything",
+      "try_it": "Make one simple sauce from scratch instead of buying a jar.",
+      "source": "ronaldo_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "Ronaldo takes no cheat days, even on holidays.",
+      "quote": "No cheat days. His discipline is unique.",
+      "try_it": "",
+      "source": "ronaldo_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "Ronaldo does not count macros or weigh protein; he eats intuitively, more on heavy training days and less on rest days.",
+      "quote": "Higher food intake on heavy training days, lighter on rest days",
+      "try_it": "Match portion size to how active your day is.",
+      "source": "ronaldo_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "Ronaldo stays constantly hydrated.",
+      "quote": "Constant hydration",
+      "try_it": "Keep a water bottle within reach all day.",
+      "source": "ronaldo_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "Ronaldo does a Monday legs and explosiveness circuit of squats, box jumps, broad jumps, jumping lunges and lateral bounds, three rounds.",
+      "quote": "Monday — Legs + Explosiveness (circuit × 3)",
+      "try_it": "Do a bodyweight jump circuit three rounds once a week.",
+      "source": "ronaldo_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "Ronaldo does a Wednesday upper-body circuit of burpee pull-ups, bench dips, push-ups, medicine ball tosses and push presses.",
+      "quote": "Wednesday — Push / Upper Body (circuit × 3)",
+      "try_it": "Combine push-ups and dips into a three-round circuit.",
+      "source": "ronaldo_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "On Thursdays Ronaldo does power cleans (5x5) and eight 200m sprints.",
+      "quote": "200m sprints: 8 sets",
+      "try_it": "Add a weekly session of repeated short sprints.",
+      "source": "ronaldo_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "Ronaldo does a Friday total-body stability circuit with single-arm and single-leg deadlifts, tuck jumps, slams and hanging leg raises.",
+      "quote": "Friday — Total Body / Stability (circuit × 3)",
+      "try_it": "Include one-leg exercises to build balance.",
+      "source": "ronaldo_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "On Sundays Ronaldo does rope jumping in 10 one-minute-rest sets and 10 x 50m resistance sprints.",
+      "quote": "Rope jumping: 10 sets, 1 min rest between",
+      "try_it": "Jump rope in intervals for cheap cardio.",
+      "source": "ronaldo_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "Ronaldo never takes a full day off; on rest days (Tuesday/Saturday) he swims or runs.",
+      "quote": "Swimming or running — never fully off",
+      "try_it": "Make rest days easy movement days instead of couch days.",
+      "source": "ronaldo_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "Ronaldo does daily core work: 200-300 crunches, hanging leg raises, planks up to 4 minutes, side planks, ab rollouts, Russian twists and mountain climbers.",
+      "quote": "Core work: 200-300 crunch reps spread across sets",
+      "try_it": "Do a short daily core set.",
+      "source": "ronaldo_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "Ronaldo does 20 planche shoulder touches, 20 planche knee touches and 20 back extensions every day.",
+      "quote": "Planche shoulder touches: 20",
+      "try_it": "",
+      "source": "ronaldo_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "Ronaldo trains 3-5 hours a day, 5-6 days a week, counting gym, pitch and recovery.",
+      "quote": "3-5 hours per day total (gym + pitch + recovery)",
+      "try_it": "",
+      "source": "ronaldo_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "Ronaldo lifts moderate weight for high reps in circuits, never heavy singles or triples.",
+      "quote": "Rep range: 8-15 minimum, often 20-25; never heavy singles or triples",
+      "try_it": "Use lighter weights and higher reps to train safely.",
+      "source": "ronaldo_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "Ronaldo constantly introduces new workout variations to avoid stagnation.",
+      "quote": "He constantly introduces new workout variations to avoid stagnation",
+      "try_it": "Change one exercise in your routine every few weeks.",
+      "source": "ronaldo_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "Ronaldo uses his home cryotherapy chamber for about 3 minutes, twice a week after the hardest sessions and after matches.",
+      "quote": "Twice per week after the most demanding sessions, plus post-match",
+      "try_it": "",
+      "source": "ronaldo_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "Ronaldo uses a hyperbaric oxygen chamber installed in his home for recovery.",
+      "quote": "Breathes pure oxygen in a pressurized environment",
+      "try_it": "",
+      "source": "ronaldo_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "After matches Ronaldo alternates hot baths and cold plunges in his home pool, sometimes with family.",
+      "quote": "Often done in his home pool after matches, sometimes with family",
+      "try_it": "Alternate hot and cold water at the end of a shower.",
+      "source": "ronaldo_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "Ronaldo uses a Theragun percussive massage device.",
+      "quote": "Percussive massage device for muscle relaxation and blood flow",
+      "try_it": "",
+      "source": "ronaldo_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "Ronaldo swims arms-only with ankle weights for 30-45 minutes during congested fixture weeks.",
+      "quote": "Ankle weights added, arms-only swimming",
+      "try_it": "Swim with a pull buoy for low-impact upper-body work.",
+      "source": "ronaldo_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "Ronaldo practices yoga regularly, including the Warrior III pose.",
+      "quote": "Regular practice, including Warrior III pose",
+      "try_it": "Hold Warrior III for balance a few times a week.",
+      "source": "ronaldo_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "Ronaldo trains on a Pilates reformer.",
+      "quote": "Uses Pilates reformer",
+      "try_it": "Book a Pilates reformer class.",
+      "source": "ronaldo_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "Ronaldo warms up with lunges, hamstring stretches, pillar bridges, hip mobility circuits and activation sprints.",
+      "quote": "Pre-session warm-up includes lunges, hamstring stretches, pillar bridge fronts, hip mobility circuits, activation sprints",
+      "try_it": "Warm up dynamically before training.",
+      "source": "ronaldo_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "Ronaldo foam rolls after training.",
+      "quote": "Post-training recovery staple",
+      "try_it": "Foam roll for five minutes after workouts.",
+      "source": "ronaldo_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "Ronaldo does resistance band work for joint mobility and muscle activation.",
+      "quote": "Joint mobility and muscle activation work",
+      "try_it": "Keep a resistance band for mobility work.",
+      "source": "ronaldo_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "Ronaldo trains his brain with light board reaction drills, colored ball catching, memory games and VR game simulation.",
+      "quote": "Colored ball catching exercises",
+      "try_it": "Play a reaction or memory game to train focus.",
+      "source": "ronaldo_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "work",
+      "habit": "Ronaldo is first to arrive at team training and last to leave, staying an extra hour for free kicks and set pieces.",
+      "quote": "stays extra hour for free kicks and set pieces",
+      "try_it": "Spend extra time on the one skill that matters most.",
+      "source": "ronaldo_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "work",
+      "habit": "Ronaldo tracks his training load in real time with GPS systems.",
+      "quote": "Monitors training load in real time",
+      "try_it": "",
+      "source": "ronaldo_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "mindset",
+      "habit": "Ronaldo treats recovery as more important than training sessions.",
+      "quote": "Recovery is more important to me than actual training sessions due to the large number of games I have to play.",
+      "try_it": "Schedule recovery as seriously as workouts.",
+      "source": "ronaldo_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "mindset",
+      "habit": "Ronaldo keeps motivated by sticking to his routine.",
+      "quote": "Be disciplined. Keeping yourself motivated and sticking to your routine is key.",
+      "try_it": "",
+      "source": "ronaldo_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "mindset",
+      "habit": "Ronaldo visualizes specific game scenarios before matches.",
+      "quote": "I like to visualize a few points that can happen in a game.",
+      "try_it": "Picture a key moment going well before a big event.",
+      "source": "ronaldo_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "mindset",
+      "habit": "Ronaldo meditates for 15-20 minutes almost daily, especially on match days.",
+      "quote": "I tried it, 15/20 mins, it really works.",
+      "try_it": "Meditate 15 minutes before a stressful day.",
+      "source": "ronaldo_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "mindset",
+      "habit": "Before free kicks and critical moments Ronaldo slows his breathing to 5-7 breaths per minute.",
+      "quote": "Decreases to 5-7 breaths per minute in high-pressure moments",
+      "try_it": "Take slow breaths before a high-pressure moment.",
+      "source": "ronaldo_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "mindset",
+      "habit": "Ronaldo uses a self-talk script in crucial moments to focus on execution.",
+      "quote": "I've done it thousands of times before. It's simple. Just a great strike.",
+      "try_it": "Write a one-line script to repeat under pressure.",
+      "source": "ronaldo_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "mindset",
+      "habit": "Ronaldo practices self-hypnosis daily to focus, relax and recover.",
+      "quote": "Used to enhance focus, relax, and accelerate recovery",
+      "try_it": "",
+      "source": "ronaldo_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "mindset",
+      "habit": "Ronaldo values consistency over obsession about health.",
+      "quote": "Look after yourself without obsessing about it. The most important thing of all is consistency.",
+      "try_it": "",
+      "source": "ronaldo_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    }
+  ]
+}

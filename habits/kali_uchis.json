@@ -1,0 +1,550 @@
+{
+  "person": "Kali Uchis",
+  "kind": "artist",
+  "sources": [
+    {
+      "title": "kali_uchis_interviews_raw.md",
+      "url": ""
+    },
+    {
+      "title": "Remezcla, 2017",
+      "url": "https://remezcla.com/features/music/kali-uchis-nuestro-planeta-interview/"
+    },
+    {
+      "title": "Radiónica, 2018",
+      "url": "https://radionica.rocks/musica/musica-internacional/el-lado-b-de-kali-uchis"
+    },
+    {
+      "title": "Vice, 2015",
+      "url": "https://www.vice.com/en/article/kali-uchis-interview-2015"
+    },
+    {
+      "title": "Interview Magazine, 2021",
+      "url": "https://interviewmagazine.com/music/kali-uchis-add-to-queue-cool-girl-summer"
+    }
+  ],
+  "habits": [
+    {
+      "category": "routine",
+      "habit": "On her first night back in Colombia she stays awake by the window listening to the rain and breathing the air.",
+      "quote": "The first night of this trip I just stayed awake by the window watching the rain at night.",
+      "try_it": "On the first night of a trip, spend ten quiet minutes just taking the place in.",
+      "source": "Remezcla, 2017",
+      "url": "https://remezcla.com/features/music/kali-uchis-nuestro-planeta-interview/",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "routine",
+      "habit": "Before long touring stretches she takes time off around her birthday to relax.",
+      "quote": "Then I’m going to take some time off for my birthday. I just want to relax now because I’m going to really be on the road touring for a while.",
+      "try_it": "Block out rest time before a busy season, not just after it.",
+      "source": "Interview Magazine, 2021",
+      "url": "https://interviewmagazine.com/music/kali-uchis-add-to-queue-cool-girl-summer",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "travel",
+      "habit": "Kali Uchis considers Colombia home and went back to Pereira to shoot a video celebrating its natural magic.",
+      "quote": "the country I have had the honor of also calling home my entire life, Colombia.",
+      "try_it": "Go back to the place you call home and see it with fresh eyes.",
+      "source": "Telepatia Production Note (Variety, Instagram, 2021)",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "travel",
+      "habit": "Colombia, where most of her family lives, is the place that has always felt most like home; she visited all the time after moving to the U.S.",
+      "quote": "I visited Colombia all the time after we moved; it has always felt most like home.",
+      "try_it": "Go back to your family's hometown regularly, not just for emergencies.",
+      "source": "Remezcla, 2017",
+      "url": "https://remezcla.com/features/music/kali-uchis-nuestro-planeta-interview/",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "travel",
+      "habit": "In 2017 she was looking for an apartment in Medellín so she could spend more time in Colombia.",
+      "quote": "now she’s looking for an apartment in Medellín to spend more time in the country",
+      "try_it": "",
+      "source": "Remezcla, 2017",
+      "url": "https://remezcla.com/features/music/kali-uchis-nuestro-planeta-interview/",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "travel",
+      "habit": "Her perfect plan in Colombia is being home in Pereira: arepa with cheese and coffee for breakfast, enjoying the nature around the house, visiting relatives in Salento or Medellín, and an afternoon ice pop.",
+      "quote": "observar la naturaleza que rodea su casa, visitar a sus familiares en Salento o Medellín y tardear con una paleta de helado en su mano, ese es el plan perfecto de Kali Uchis en Colombia",
+      "try_it": "Make a simple 'perfect day' ritual for when you visit home.",
+      "source": "Radiónica, 2018",
+      "url": "https://radionica.rocks/musica/musica-internacional/el-lado-b-de-kali-uchis",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "travel",
+      "habit": "Around Los Angeles she loves the beach and ocean, road trips to the desert, and the mountains an hour out of the city.",
+      "quote": "I really like the beach out here, the ocean. Going on roadtrips, to the desert…",
+      "try_it": "Take a day road trip from your city to the nearest beach, desert or mountain.",
+      "source": "Vice, 2015",
+      "url": "https://www.vice.com/en/article/kali-uchis-interview-2015",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fun",
+      "habit": "Kali Uchis makes her own clothes and uses style as a creative outlet instead of buying trendy brand names.",
+      "quote": "I prefer to make my own clothes and use style as another creative outlet",
+      "try_it": "Alter or make a piece of clothing instead of buying new.",
+      "source": "Crack Magazine — Aesthetic: Kali Uchis",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fun",
+      "habit": "As a teenager Kali Uchis shopped for secondhand clothes and made new clothes out of them.",
+      "quote": "shopping for secondhand clothes and creating new clothes out of them.",
+      "try_it": "Thrift a piece and remake it into something new.",
+      "source": "BeatRoute — Kali Uchis Is Living A Retro Daydream",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fun",
+      "habit": "Kali Uchis plays with vintage styles from the 60s through the 90s, making old things new.",
+      "quote": "I just loved being able to take something old and make it new, fresh, modern and make it my own.",
+      "try_it": "",
+      "source": "BeatRoute — Kali Uchis Is Living A Retro Daydream",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fun",
+      "habit": "Kali Uchis loves lowrider cars; spotting one in Colombia felt like spotting a unicorn.",
+      "quote": "when I saw a beautiful lowrider it was like spotting a unicorn.",
+      "try_it": "",
+      "source": "Crack Magazine — Aesthetic: Kali Uchis",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fun",
+      "habit": "Her ideal place to drink tequila is the beach, with Mexican music playing.",
+      "quote": "On the beach, for sure. I guess probably some Mexican music to keeps the vibes up.",
+      "try_it": "Pack a playlist that matches the place before a beach day.",
+      "source": "Interview Magazine, 2021",
+      "url": "https://interviewmagazine.com/music/kali-uchis-add-to-queue-cool-girl-summer",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "quirks",
+      "habit": "Kali Uchis has always listened to older music, so much that people looking at her iTunes would ask what it was.",
+      "quote": "I've always listened to older music.",
+      "try_it": "Dig into music from before you were born.",
+      "source": "NPR — Kali Uchis on Red Moon in Venus (2023)",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "quirks",
+      "habit": "Kali Uchis uses her style as an extension of herself to show her moods.",
+      "quote": "I like to experiment with my style and use it as an extension of myself",
+      "try_it": "Dress for your mood on purpose.",
+      "source": "Dazed — How Kali Uchis Crafted Her Singular Cinematic Vision (2018)",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "quirks",
+      "habit": "While making Telepatia, Kali Uchis sent telepathic healing love to everyone.",
+      "quote": "while making it I sent telepathic healing love to all.",
+      "try_it": "",
+      "source": "Telepatia Production Note (Variety, Instagram, 2021)",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "quirks",
+      "habit": "Kali Uchis feels relief once a record is out because she can no longer alter it.",
+      "quote": "it feels so good to finally have the record out, because I can't alter it anymore.",
+      "try_it": "",
+      "source": "Clash Magazine — In Conversation: Kali Uchis",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "work",
+      "habit": "Kali Uchis works best alone in her room, starting songs from scratch on the keyboard.",
+      "quote": "The way I work best is still from scratch on the keyboard, when I'm by myself in my room.",
+      "try_it": "Find the solo setup where you do your best work and protect time for it.",
+      "source": "Rolling Stone — Pop Loner Kali Uchis on Growing Up Punk in Colombia (2018)",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "work",
+      "habit": "Kali Uchis writes many of her best songs in about 10 minutes and records them fast, avoiding songs she has to struggle with.",
+      "quote": "I can write a song in like, 10 minutes, and record them really fast",
+      "try_it": "Try a 10-minute timer for a first draft and don't overthink it.",
+      "source": "Dazed — How Kali Uchis Crafted Her Singular Cinematic Vision (2018)",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "work",
+      "habit": "Kali Uchis believes music shouldn't be overthought; her favorite songs were all made in under ten minutes.",
+      "quote": "It shouldn't be so overthought.",
+      "try_it": "",
+      "source": "Vice — Kali Uchis Wants to Give You a New Perspective (2015)",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "work",
+      "habit": "Kali Uchis catches melodies and lyrics that pop into her head at random moments.",
+      "quote": "Most of the time, randomly a melody and lyrics will pop into my head.",
+      "try_it": "Capture random ideas the moment they arrive.",
+      "source": "Music Connection — Q&A with Kali Uchis",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "work",
+      "habit": "Kali Uchis revisits captured ideas later in the studio and sits on them before finishing.",
+      "quote": "I revisit it later when I'm in the studio and I sit on it.",
+      "try_it": "Let ideas rest, then come back to them in your work space.",
+      "source": "Music Connection — Q&A with Kali Uchis",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "work",
+      "habit": "Kali Uchis records song ideas on her phone; she recorded one while recovering from labor with her son asleep beside her.",
+      "quote": "she started recording the idea on her phone",
+      "try_it": "Use your phone's voice memos to save ideas wherever you are.",
+      "source": "AP / Washington Post — Kali Uchis Pours Her Heart Into 'Sincerely' (2025)",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "work",
+      "habit": "For Sincerely, Kali Uchis wrote most songs as vocal melodies with no music first, adding production afterward.",
+      "quote": "were written with no music, just songs that came to her",
+      "try_it": "",
+      "source": "AP / Washington Post — Kali Uchis Pours Her Heart Into 'Sincerely' (2025)",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "work",
+      "habit": "Kali Uchis travels to make albums, starting production in Miami, continuing in Los Angeles and refining in London.",
+      "quote": "started production in Miami, then Los Angeles, and refined in London.",
+      "try_it": "Change cities or rooms between project phases for fresh perspective.",
+      "source": "W Magazine — Kali Uchis Makes Music Without Fear (2020)",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "work",
+      "habit": "Kali Uchis works alone to keep her essence in the music.",
+      "quote": "I get a lot of my essence in music",
+      "try_it": "",
+      "source": "GRAMMY.com — Kali Uchis on Orquideas (2024)",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "work",
+      "habit": "Kali Uchis keeps collaborations on her projects to a minimum.",
+      "quote": "I don't really like to have a lot of collaborations on my projects.",
+      "try_it": "",
+      "source": "Remezcla — Kali Uchis Sin Miedo Breakdown (2020)",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "work",
+      "habit": "Kali Uchis picks collaborators who are very much in their own world.",
+      "quote": "I just wanted the collaborators to be people who are very much in their own world.",
+      "try_it": "Work with people who have a strong world of their own.",
+      "source": "NYLON — The Metamorphosis Of Kali Uchis (2018)",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "work",
+      "habit": "With her friend Tyler, the Creator, Kali Uchis works freely and makes lots of songs without restricting the sound.",
+      "quote": "we can just make a million songs and put them on the record.",
+      "try_it": "Make lots of loose drafts with a trusted friend.",
+      "source": "NME — Kali Uchis on 'Isolation' (2018)",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "work",
+      "habit": "Kali Uchis tries to balance feminine and masculine energy when she writes.",
+      "quote": "I really try to balance my feminine and masculine energy when I write.",
+      "try_it": "",
+      "source": "Dazed — How Kali Uchis Crafted Her Singular Cinematic Vision (2018)",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "work",
+      "habit": "Kali Uchis deliberately pushes herself away from the jazzy, soulful melodies she naturally gravitates to.",
+      "quote": "I have to push myself to stay away from jazzy or soulful melodies because naturally I am drawn to do that.",
+      "try_it": "Notice your default move and consciously try a different one.",
+      "source": "W Magazine — Kali Uchis Makes Music Without Fear (2020)",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "work",
+      "habit": "Kali Uchis writes like keeping an open diary, writing whatever she feels.",
+      "quote": "My music is always just an open diary. I just write whatever I feel.",
+      "try_it": "Keep a diary and write whatever you feel without editing.",
+      "source": "Rolling Stone — Pop Loner Kali Uchis on Growing Up Punk in Colombia (2018)",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "work",
+      "habit": "Kali Uchis stays private by writing about her experiences in an abstract way.",
+      "quote": "When I write about my experiences I still write about them in an abstract way.",
+      "try_it": "",
+      "source": "NME — Kali Uchis on 'Isolation' (2018)",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "work",
+      "habit": "For Sincerely, Kali Uchis wrote each song as a letter to the world, to a person, or to herself.",
+      "quote": "this is my letter to the world, this is my letter to this person",
+      "try_it": "Write a letter to someone (or yourself) you'll never send.",
+      "source": "AP / Washington Post — Kali Uchis Pours Her Heart Into 'Sincerely' (2025)",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "work",
+      "habit": "Kali Uchis spent a year experimenting musically and with her own vocal range.",
+      "quote": "I spent the last year experimenting musically and with my own vocal range.",
+      "try_it": "",
+      "source": "Vice — Kali Uchis Wants to Give You a New Perspective (2015)",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "work",
+      "habit": "Kali Uchis directed the Telepatia video in Pereira, Colombia, fully improvised with kids and animals in the street and nothing overproduced.",
+      "quote": "kids and animals in the street, all improvisation, nothing overproduced or contrived.",
+      "try_it": "",
+      "source": "Telepatia Production Note (Variety, Instagram, 2021)",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "work",
+      "habit": "Kali Uchis draws a lot of her creativity from nature, where she feels God exists.",
+      "quote": "feels nature is where God exists and where a lot of her creativity thrives",
+      "try_it": "Take creative problems outside into nature.",
+      "source": "AP / Washington Post — Kali Uchis Pours Her Heart Into 'Sincerely' (2025)",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "work",
+      "habit": "Kali Uchis would rather skip radio than change her song.",
+      "quote": "I'd rather not go to radio than change my song.",
+      "try_it": "",
+      "source": "GRAMMY.com — Kali Uchis on Orquideas (2024)",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "work",
+      "habit": "As a perfectionist, Kali Uchis used to throw out whole projects and start new ones until she forced herself to release.",
+      "quote": "Every project I made, I just threw it out and would start a new project.",
+      "try_it": "",
+      "source": "NYLON — The Metamorphosis Of Kali Uchis (2018)",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "mindset",
+      "habit": "Kali Uchis has to keep actively working on her Spanish or she feels she'll lose it.",
+      "quote": "I need to be constantly staying on top of my shit when it comes to my language",
+      "try_it": "Practice a language you don't want to lose a little every day.",
+      "source": "Rolling Stone — Pop Loner Kali Uchis on Growing Up Punk in Colombia (2018)",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "mindset",
+      "habit": "Kali Uchis approaches life, and especially making music, like ripping off a Band-Aid.",
+      "quote": "I look at life in general as like ripping off a Band-Aid, especially when I create music.",
+      "try_it": "When stalling, just do the thing quickly.",
+      "source": "W Magazine — Kali Uchis Makes Music Without Fear (2020)",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "mindset",
+      "habit": "Kali Uchis trusts spontaneity and intuition and dislikes overly calculated things.",
+      "quote": "I am very much a creature of spontaneity and intuition.",
+      "try_it": "",
+      "source": "W Magazine — Kali Uchis Makes Music Without Fear (2020)",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "mindset",
+      "habit": "Kali Uchis makes art for herself, not for how it will be received.",
+      "quote": "The point of art isn't about how people are going to receive it. The point is for it to be for me.",
+      "try_it": "Make one thing purely for yourself.",
+      "source": "W Magazine — Kali Uchis Makes Music Without Fear (2020)",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "mindset",
+      "habit": "Kali Uchis doesn't make music for the numbers and says she never feels pressure.",
+      "quote": "I never feel pressure.",
+      "try_it": "",
+      "source": "GRAMMY.com — Kali Uchis on Orquideas (2024)",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "mindset",
+      "habit": "Kali Uchis avoids competing with others and only tries to one-up herself.",
+      "quote": "I don't want to be in competition with anyone, I always want to one-up myself.",
+      "try_it": "Compare yourself only to your past self.",
+      "source": "Clash Magazine — In Conversation: Kali Uchis",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "mindset",
+      "habit": "Kali Uchis gives herself space and time to grow.",
+      "quote": "We have to give ourselves the space and the time to grow.",
+      "try_it": "",
+      "source": "Clash Magazine — In Conversation: Kali Uchis",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "mindset",
+      "habit": "Kali Uchis constantly tries to see things from new perspectives to evolve and reinvent herself.",
+      "quote": "I'm constantly trying to look at things from a different view",
+      "try_it": "",
+      "source": "NME — Kali Uchis on 'Isolation' (2018)",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "mindset",
+      "habit": "Kali Uchis loves to reinvent herself.",
+      "quote": "I invent myself, and I love to reinvent myself.",
+      "try_it": "",
+      "source": "NYLON — The Metamorphosis Of Kali Uchis (2018)",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "mindset",
+      "habit": "Kali Uchis prefers a slow, steady rise over sudden fame.",
+      "quote": "I want a silent ascent to iconic.",
+      "try_it": "",
+      "source": "W Magazine — Kali Uchis Makes Music Without Fear (2020)",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "mindset",
+      "habit": "Kali Uchis believes music can never be forced and must come straight from the soul.",
+      "quote": "It can never be forced.",
+      "try_it": "",
+      "source": "Remezcla — Kali Uchis Sin Miedo Breakdown (2020)",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "mindset",
+      "habit": "Kali Uchis used music-making to get through grief, making the music she needed.",
+      "quote": "I really did make the music that I needed for my grieving process",
+      "try_it": "Use writing or making something as a way to process hard times.",
+      "source": "AP / Washington Post — Kali Uchis Pours Her Heart Into 'Sincerely' (2025)",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "mindset",
+      "habit": "Kali Uchis finds writing to be a healing process.",
+      "quote": "Writing for it has been a super healing process.",
+      "try_it": "",
+      "source": "Variety — Kali Uchis on 'Orquideas' (2024)",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "mindset",
+      "habit": "Kali Uchis refuses to stick to one language just because it sells better.",
+      "quote": "I'm going to do both because I can do both.",
+      "try_it": "",
+      "source": "Billboard — Kali Uchis on Tour, Motherhood, Don Toliver & Her Bilingual Music (2025)",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "mindset",
+      "habit": "Kali Uchis made a point of finding her own voice and not being too inspired by anyone else.",
+      "quote": "It was always important to find my own voice, to not be too inspired by anyone else.",
+      "try_it": "",
+      "source": "Music Connection — Q&A with Kali Uchis",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "mindset",
+      "habit": "Kali Uchis sticks with her own vision as an artist.",
+      "quote": "When you have a strong vision as an artist, it's important to stick with that.",
+      "try_it": "",
+      "source": "Clash Magazine — In Conversation: Kali Uchis",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "mindset",
+      "habit": "Kali Uchis values unique voices over perfect ones.",
+      "quote": "I've always been interested in unique voices as opposed to perfect voices.",
+      "try_it": "",
+      "source": "Clash Magazine — In Conversation: Kali Uchis",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "mindset",
+      "habit": "Kali Uchis encourages people to try something different.",
+      "quote": "I'm always going to encourage people to try something different.",
+      "try_it": "",
+      "source": "Variety — Kali Uchis on 'Orquideas' (2024)",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "mindset",
+      "habit": "Kali Uchis stands up for herself and refuses to let people judge her by appearances.",
+      "quote": "I wanted to stand up for myself and I wanted to not let anyone think they know me based on appearances.",
+      "try_it": "",
+      "source": "NME — Kali Uchis on 'Isolation' (2018)",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "mindset",
+      "habit": "Kali Uchis sees her circumstances as malleable, believing you can live many lives within one.",
+      "quote": "You can live so many different lives just inside this one.",
+      "try_it": "When you feel stuck, remember circumstances can change.",
+      "source": "Crack Magazine — Aesthetic: Kali Uchis",
+      "url": "",
+      "added": "2026-12-09"
+    }
+  ]
+}

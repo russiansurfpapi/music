@@ -1,0 +1,562 @@
+{
+  "person": "Lionel Messi",
+  "kind": "athlete",
+  "sources": [
+    {
+      "title": "messi_fitness.md",
+      "url": ""
+    },
+    {
+      "title": "beIN Sports, 2024",
+      "url": "https://beinsports.com/en-us/soccer/articles-video/places-messi-wants-to-visit-2024-06-20"
+    },
+    {
+      "title": "NPR, 2026",
+      "url": "https://www.npr.org/2026/08/04/nx-s1-5915787/lionel-messis-rosario-argentina"
+    },
+    {
+      "title": "La Capital, 2021",
+      "url": "https://www.lacapital.com.ar/ovacion/messi-en-rosario-es-donde-me-junto-mi-infancia-n2662673.html"
+    },
+    {
+      "title": "Football España, 2022",
+      "url": "https://www.football-espana.net/2022/06/21/lionel-messi-enjoys-vacation-in-ibiza-with-his-family-and-cesc-fabregas"
+    },
+    {
+      "title": "Legit.ng, 2021",
+      "url": "https://www.legit.ng/sports/1427146-messi-heads-ibiza-suarez-families-final-lap-holiday/"
+    },
+    {
+      "title": "La Capital, 2024",
+      "url": "https://www.lacapital.com.ar/ovacion/rosario-es-el-pesebre-messi-donde-disfruta-la-navidad-y-tiene-dos-suenos-mundiales-n10171095.html"
+    },
+    {
+      "title": "Goal, 2025",
+      "url": "https://www.goal.com/en/lists/footballers-favourite-holiday-destinations-revealed-lionel-messi-cristiano-ronaldo-and-mohamed-salah/bltda533b4fcf7e559a"
+    }
+  ],
+  "habits": [
+    {
+      "category": "routine",
+      "habit": "Lionel Messi goes to bed around 9 PM.",
+      "quote": "Bedtime around **21:00 (9 PM)**",
+      "try_it": "Try a 9 PM bedtime for a week.",
+      "source": "messi_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "routine",
+      "habit": "Lionel Messi sleeps 8-9 hours per night.",
+      "quote": "8-9 hours of sleep per night",
+      "try_it": "",
+      "source": "messi_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "routine",
+      "habit": "Lionel Messi naps when his schedule allows.",
+      "quote": "Naps when schedule allows",
+      "try_it": "Take a short nap on days you can fit one in.",
+      "source": "messi_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "routine",
+      "habit": "Lionel Messi drinks 1-2 gourds of yerba mate every morning, a habit since childhood.",
+      "quote": "Yerba mate is part of my life. It has always been. Since I was a child.",
+      "try_it": "Make one morning drink a fixed daily ritual.",
+      "source": "messi_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "routine",
+      "habit": "Lionel Messi starts breakfast with warm lemon water.",
+      "quote": "Warm lemon water",
+      "try_it": "Start your day with warm lemon water.",
+      "source": "messi_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "routine",
+      "habit": "Lionel Messi ends the day with herbal tea after dinner.",
+      "quote": "Herbal tea",
+      "try_it": "Swap evening snacks for a cup of herbal tea.",
+      "source": "messi_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "routine",
+      "habit": "Lionel Messi follows a weekly rhythm: Monday recovery and light technical work, Sunday rest or active recovery.",
+      "quote": "Monday | Recovery + light technical work",
+      "try_it": "Make Monday a light day after a big weekend.",
+      "source": "messi_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "routine",
+      "habit": "Returns to Rosario for Christmas and New Year every year and spends the break drinking mate and playing with his kids in the pool at the family home in Funes.",
+      "quote": "Por estos pagos anda Leo tomado mate, jugando con sus hijos en la pileta de Funes",
+      "try_it": "Build an unhurried at-home holiday routine with simple rituals like mate or coffee.",
+      "source": "La Capital, 2024",
+      "url": "https://www.lacapital.com.ar/ovacion/rosario-es-el-pesebre-messi-donde-disfruta-la-navidad-y-tiene-dos-suenos-mundiales-n10171095.html",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "travel",
+      "habit": "Spends every holiday in his hometown of Rosario, Argentina, with his family; now that his break falls in December he is there for the Argentine summer and Christmas, which he calls sacred.",
+      "quote": "Whenever I have vacations, I go to Rosario, and even more now that my calendar has changed and my vacations are in December when it's summer in Argentina. For me, the holidays are very special and being in Rosario with my people is sacred.",
+      "try_it": "Make one holiday a year a fixed trip home to family.",
+      "source": "beIN Sports, 2024",
+      "url": "https://beinsports.com/en-us/soccer/articles-video/places-messi-wants-to-visit-2024-06-20",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "travel",
+      "habit": "Says being in Rosario reconnects him with his childhood, his neighbourhood, his friends and both his and Antonela's families.",
+      "quote": "Es donde me junto con mi infancia, me vienen muchos recuerdos de mi infancia, tanto del barrio como de la ciudad.",
+      "try_it": "Revisit the streets and spots you grew up around.",
+      "source": "La Capital, 2021",
+      "url": "https://www.lacapital.com.ar/ovacion/messi-en-rosario-es-donde-me-junto-mi-infancia-n2662673.html",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "travel",
+      "habit": "Wants to tour Argentina properly with his wife and three sons once his career ends, to see places in his own country he only knows from photos.",
+      "quote": "I still need to explore Argentina. I never had the opportunity. It’s something we always talk about with Antonela, doing it as a family",
+      "try_it": "Make a list of places in your own country you have never seen.",
+      "source": "beIN Sports, 2024",
+      "url": "https://beinsports.com/en-us/soccer/articles-video/places-messi-wants-to-visit-2024-06-20",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "travel",
+      "habit": "Holidays in Ibiza in summer with Antonela and their three sons, together with close friends such as Cesc Fabregas and Luis Suarez and their families.",
+      "quote": "Lionel Messi is enjoying a vacation with his family in Ibiza. The Paris Saint-Germain forward is there with his wife, Antonela Roccuzzo, and his three children, as well as friend and former Barcelona teammate Cesc Fabregas",
+      "try_it": "Plan a shared trip with another family you are close to.",
+      "source": "Football España, 2022",
+      "url": "https://www.football-espana.net/2022/06/21/lionel-messi-enjoys-vacation-in-ibiza-with-his-family-and-cesc-fabregas",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "travel",
+      "habit": "Ibiza is widely reported as his favourite holiday spot, and the Messi and Suarez families have long taken their holidays together.",
+      "quote": "The Argentine superstar has jetted off to his favourite holiday spot in Ibiza along with his best friend Suarez and their respective families.",
+      "try_it": "",
+      "source": "Legit.ng, 2021",
+      "url": "https://www.legit.ng/sports/1427146-messi-heads-ibiza-suarez-families-final-lap-holiday/",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "travel",
+      "habit": "Also spent a seaside break in Miami after winning the 2021 Copa America.",
+      "quote": "he chose to holiday beside the shores of the sea of Miami in the United States",
+      "try_it": "",
+      "source": "Legit.ng, 2021",
+      "url": "https://www.legit.ng/sports/1427146-messi-heads-ibiza-suarez-families-final-lap-holiday/",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "quirks",
+      "habit": "Lionel Messi drinks his yerba mate hot and bitter after switching from sweet.",
+      "quote": "I used to drink it sweet, but then got used to the bitterness",
+      "try_it": "Gradually cut the sugar in your coffee or tea.",
+      "source": "messi_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "quirks",
+      "habit": "Lionel Messi walks more than he runs in games, saving sprints for decisive moments.",
+      "quote": "saving sprints for critical attacking moments rather than continuous movement",
+      "try_it": "Save your best energy for the few moments that matter most.",
+      "source": "messi_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "Lionel Messi eats oatmeal with honey, banana and chia seeds for breakfast.",
+      "quote": "Oatmeal with honey, banana, chia seeds",
+      "try_it": "Top your oatmeal with banana, honey and chia seeds.",
+      "source": "messi_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "Lionel Messi has almonds or walnuts at breakfast.",
+      "quote": "Almonds or walnuts",
+      "try_it": "",
+      "source": "messi_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "Lionel Messi has a mid-morning smoothie of almond milk, berries, spinach and plant protein.",
+      "quote": "Smoothie (almond milk, berries, spinach, plant protein)",
+      "try_it": "Blend spinach into a berry smoothie mid-morning.",
+      "source": "messi_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "Lionel Messi snacks on gluten-free toast with avocado mid-morning.",
+      "quote": "Gluten-free toast with avocado",
+      "try_it": "",
+      "source": "messi_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "Lionel Messi makes lunch his largest meal: grilled chicken or sea bass with quinoa or brown rice and vegetables.",
+      "quote": "**Lunch (largest meal):**",
+      "try_it": "Make lunch your biggest meal and dinner lighter.",
+      "source": "messi_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "Lionel Messi eats an apple or orange with pumpkin seeds as an afternoon snack.",
+      "quote": "Apple or orange with pumpkin seeds",
+      "try_it": "Pair fruit with a handful of seeds for an afternoon snack.",
+      "source": "messi_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "Lionel Messi eats a light dinner of roasted chicken or vegetable soup with sweet potatoes or lentils and sautéed greens.",
+      "quote": "**Dinner (light):**",
+      "try_it": "",
+      "source": "messi_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "Lionel Messi's favorite meal is roasted chicken thighs with root vegetables, garlic, leek and thyme, roasted 45 minutes at 190°C.",
+      "quote": "Roasted chicken with root vegetables",
+      "try_it": "Roast chicken thighs on a tray of root vegetables at 190°C for 45 minutes.",
+      "source": "messi_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "Lionel Messi eats gluten-free pasta with olive oil and a touch of Parmesan 2-3 hours before a match.",
+      "quote": "Gluten-free pasta with olive oil and a touch of Parmesan",
+      "try_it": "Eat a simple pasta meal a few hours before a big physical event.",
+      "source": "messi_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "Lionel Messi eats seasonal fruits like mangoes, apples and bananas 1-1.5 hours before kickoff.",
+      "quote": "Seasonal fruits — mangoes, apples, bananas",
+      "try_it": "Eat a piece of fruit an hour before exercise.",
+      "source": "messi_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "The day before a match, Lionel Messi eats fish or chicken with boiled potatoes, greens and fruit.",
+      "quote": "Fish or chicken with boiled potatoes, greens, and fruit",
+      "try_it": "",
+      "source": "messi_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "After matches, Lionel Messi recovers with pasta salad or protein-rich sushi plus coconut water or electrolyte drinks.",
+      "quote": "Pasta salad or protein-rich sushi",
+      "try_it": "",
+      "source": "messi_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "Lionel Messi keeps sweets like chocolate, dulce de leche and ice cream for rare occasions.",
+      "quote": "I like anything sweet. I try not to eat too much of it, but I like it.",
+      "try_it": "Keep your favorite treat, but save it for occasions.",
+      "source": "messi_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "Lionel Messi cut back on meat because too much is hard to digest.",
+      "quote": "The amount of meat normally eaten by Argentinians and Uruguayans is too much",
+      "try_it": "Replace a couple of meat meals a week with fish or legumes.",
+      "source": "messi_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "Lionel Messi stays away from refined sugar, fizzy drinks and refined flour.",
+      "quote": "Poser immediately eliminated: refined sugar, fizzy drinks, excessive meat, refined flour",
+      "try_it": "Drop fizzy drinks for a month.",
+      "source": "messi_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "Lionel Messi drinks more water and eats more vegetables, less pizza and sugar.",
+      "quote": "Less pizza, less sugar. More water, more vegetables.",
+      "try_it": "",
+      "source": "messi_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "Lionel Messi builds meals on water, extra virgin olive oil, whole grains, fresh fruit and fresh vegetables.",
+      "quote": "**Extra virgin olive oil**",
+      "try_it": "Cook with extra virgin olive oil and whole grains.",
+      "source": "messi_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "Lionel Messi drinks up to 3 protein shakes a day before matches to compensate for less meat.",
+      "quote": "up to **3 protein shakes per day** before matches",
+      "try_it": "",
+      "source": "messi_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "Lionel Messi takes vitamin D3 daily and magnesium in the evening.",
+      "quote": "Magnesium: 300-400 mg evening",
+      "try_it": "",
+      "source": "messi_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "Lionel Messi drinks Gatorade Endurance during training for the extra sodium in Florida heat.",
+      "quote": "Gatorade Endurance formula during training",
+      "try_it": "",
+      "source": "messi_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "Lionel Messi pre-hydrates and drinks abundant water throughout the day.",
+      "quote": "Pre-hydration emphasis over reactive drinking",
+      "try_it": "Drink water before you feel thirsty.",
+      "source": "messi_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "food",
+      "habit": "Lionel Messi is functionally alcohol-free during the season, drinking only at rare celebrations.",
+      "quote": "Functionally zero during season, rare celebrations",
+      "try_it": "",
+      "source": "messi_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "Lionel Messi stretches for over an hour a day during the competitive season.",
+      "quote": "Over **1 hour daily** of stretching during competitive seasons",
+      "try_it": "Add 10 minutes of stretching to your day.",
+      "source": "messi_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "Lionel Messi's stretching is built on lunges, hamstring stretches, pillar bridge fronts and pillar skips.",
+      "quote": "Four primary stretching movements: lunges, hamstring stretches, pillar bridge fronts, pillar skips",
+      "try_it": "",
+      "source": "messi_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "Lionel Messi cools down with a 5-10 minute jog.",
+      "quote": "Cool-down: 5-10 minute jog",
+      "try_it": "Finish workouts with an easy 5-minute jog.",
+      "source": "messi_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "Lionel Messi trains with bodyweight, dumbbells and medicine balls, never heavy barbells.",
+      "quote": "Bodyweight, dumbbells, and medicine balls dominate — no heavy barbell work",
+      "try_it": "",
+      "source": "messi_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "Lionel Messi does sit-ups and ab exercises daily.",
+      "quote": "Seated sit-ups and ab exercises daily",
+      "try_it": "Do a short core routine every day.",
+      "source": "messi_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "Lionel Messi does pull-ups and medicine ball rotational throws and slams in the gym.",
+      "quote": "Medicine ball workouts (rotational throws, slams)",
+      "try_it": "",
+      "source": "messi_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "Lionel Messi does resistance band hip flexor training for injury prevention.",
+      "quote": "Resistance band work — targeted hip flexor training",
+      "try_it": "",
+      "source": "messi_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "Lionel Messi starts speed workouts with a pillar bridge held 30 seconds for 2 sets.",
+      "quote": "Pillar bridge (front): 30 seconds × 2 sets",
+      "try_it": "Warm up with two 30-second planks.",
+      "source": "messi_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "Lionel Messi does plyometrics like hurdle hops and split squat jumps.",
+      "quote": "Split squat jump: 4 reps each side × 2-3 sets",
+      "try_it": "",
+      "source": "messi_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "Lionel Messi practices short 10-yard acceleration drills.",
+      "quote": "Acceleration (split stance): 10 yards × 3-5 sets",
+      "try_it": "",
+      "source": "messi_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "Lionel Messi recovers with contrast water therapy alternating hot and cold.",
+      "quote": "Contrast water therapy (alternating hot/cold)",
+      "try_it": "End a shower alternating hot and cold.",
+      "source": "messi_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "Lionel Messi uses ice baths and hydrotherapy after training.",
+      "quote": "Ice baths and hydrotherapy",
+      "try_it": "",
+      "source": "messi_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "Lionel Messi added a self-proposed double training shift with a private trainer alongside Rodrigo De Paul.",
+      "quote": "We proposed a double shift for ourselves",
+      "try_it": "Find a training partner and add one extra session together.",
+      "source": "messi_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "fitness",
+      "habit": "Lionel Messi treats sleep as his primary recovery tool.",
+      "quote": "Sleep treated as the primary recovery tool",
+      "try_it": "",
+      "source": "messi_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "work",
+      "habit": "Lionel Messi trains with short-distance explosive drills, dribbling circuits and finishing repetitions.",
+      "quote": "short-distance explosive drills, dribbling circuits, finishing repetitions",
+      "try_it": "Practice the core skills of your craft in short, repeated reps.",
+      "source": "messi_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "work",
+      "habit": "Lionel Messi wears Adidas X Crazyfast and Nemeziz boots tuned for acceleration and close control.",
+      "quote": "Adidas X Crazyfast and Nemeziz boots",
+      "try_it": "Pick tools tuned for the specific thing you do most.",
+      "source": "messi_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "work",
+      "habit": "Lionel Messi works with wearable devices and data tracking for real-time performance monitoring.",
+      "quote": "Wearable devices and data tracking for real-time performance monitoring",
+      "try_it": "Track one number that tells you how your body is doing.",
+      "source": "messi_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "mindset",
+      "habit": "Lionel Messi keeps wanting to be the best he can be every day regardless of age.",
+      "quote": "I still want to be the best I can be every day. Age doesn't change that.",
+      "try_it": "",
+      "source": "messi_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "mindset",
+      "habit": "Lionel Messi adjusts what he eats with age, accepting that his body at 27 needs different food than at 18.",
+      "quote": "What you can put into your body at 18 or 19 years of age is not the same as what you can put in at 27.",
+      "try_it": "Revisit your diet as you get older instead of eating like you did at 20.",
+      "source": "messi_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    },
+    {
+      "category": "mindset",
+      "habit": "Lionel Messi values quality of effort over quantity, using short bursts with controlled recovery.",
+      "quote": "Quality of efforts over quantity",
+      "try_it": "",
+      "source": "messi_fitness.md",
+      "url": "",
+      "added": "2026-12-09"
+    }
+  ]
+}
