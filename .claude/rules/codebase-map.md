@@ -208,3 +208,8 @@
 - `library.db.bak` — pre-classification-overhaul (2026-04-20)
 - `library.db.bak-2026-04-22` — post-session snapshot
 - `dj_sets_playlist.py` — artist name -> every YouTube DJ set fingerprinted -> one "<Artist> — All Sets" Spotify playlist; see audio-fingerprinting.md
+
+## Habits library (added 2026-12-09)
+- `habits.py` — routines / travel / fun / hosting / quirks of researched people, searchable. See `.claude/rules/habits.md`.
+- `discover_influences.py` now also runs habits research per artist (`--no-habits` to skip).
+- Data: `habits/*.json` (committed) → `HABITS.md` (generated).
